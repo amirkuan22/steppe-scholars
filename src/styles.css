@@ -54,7 +54,6 @@
 
 /* A compact Kazakhstan × UN mark adds a quiet international note to the hero. */
 
-/* The founder portrait is cropped by the frame, keeping the focus on Amir. */
-.about-founder-panel .founder-photo{align-self:start;overflow:hidden;background:#dfe7e5}
-.about-founder-panel .founder-photo img{display:block;width:100%;height:184px;object-fit:cover;object-position:center 24%}
-@media(max-width:680px){.about-founder-panel .founder-photo img{height:260px;object-position:center 20%}}
+/* Show the complete founder portrait instead of trimming it to a short landscape frame. */
+.about-founder-panel .founder-photo{align-self:start;background:#dfe7e5}
+.about-founder-panel .founder-photo img{display:block;width:100%;height:auto}
