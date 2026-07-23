@@ -45,3 +45,6 @@
 
 /* Keep the sign-up action distinct from the blue Join panel. */
 .join-card .button{background:#0d3154;border-color:#0d3154}.join-card .button:hover{background:#082842;border-color:#082842}
+
+/* Keep the hero artwork geometric and let the second word stay legible. */
+.hero-art .path{display:none}.hero-word em{color:#173d61;text-shadow:0 1px 0 #fff8}
