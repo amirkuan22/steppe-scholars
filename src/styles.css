@@ -51,3 +51,6 @@
 
 /* A subtle tinted header gives the navigation its own surface. */
 .site-header{background:#e7f0ee;border-bottom-color:#d3e0de}.language-toggle{background:#d7e4e1}.language-toggle button.active{background:#fffdf9}.site-header .button{background:#123b5e;border-color:#123b5e}.site-header .button:hover{background:#0d3154;border-color:#0d3154}
+
+/* A compact Kazakhstan × UN mark adds a quiet international note to the hero. */
+.flag-cross{display:flex;align-items:center;gap:6px;margin:11px 0 0;font-size:20px;line-height:1}.flag-cross i{font-style:normal;color:#bb8c36;font-size:14px}
