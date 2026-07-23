@@ -48,3 +48,6 @@
 
 /* Keep the hero artwork geometric and let the second word stay legible. */
 .hero-art .path{display:none}.hero-word em{color:#173d61;text-shadow:0 1px 0 #fff8}
+
+/* A subtle tinted header gives the navigation its own surface. */
+.site-header{background:#e7f0ee;border-bottom-color:#d3e0de}.language-toggle{background:#d7e4e1}.language-toggle button.active{background:#fffdf9}.site-header .button{background:#123b5e;border-color:#123b5e}.site-header .button:hover{background:#0d3154;border-color:#0d3154}
