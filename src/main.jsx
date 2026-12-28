@@ -1,66 +1,175 @@
 import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { siteConfig, navigation, programDetails, curriculumModules, founderQualifications, teamRoles, translations } from './siteContent';
+import { siteConfig, navigation, translations } from './siteContent';
 import founderPhoto from './assets/amir-founder.png';
 import './styles.css';
 
-const Icons = {
-  arrow: () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>,
-  menu: () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>,
-  close: () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>,
-  check: () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg>,
-  mail: () => <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6" /></svg>,
-  instagram: () => <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>,
-};
-
 function usePage() {
-  const getPage = () => location.hash.replace('#/', '') || 'home';
-  const [page, setPage] = useState(getPage);
-  useEffect(() => { const onHash = () => { setPage(getPage()); window.scrollTo({ top: 0, behavior: 'smooth' }); }; addEventListener('hashchange', onHash); return () => removeEventListener('hashchange', onHash); }, []);
-  return page;
+  const current = () => location.hash.replace('#/', '').split('/')[0] || 'home';
+  const [page,setPage] = useState(current);
+  useEffect(() => { const update = () => { setPage(current()); window.scrollTo(0,0); }; window.addEventListener('hashchange',update); return () => window.removeEventListener('hashchange',update); },[]);
+  return navigation.includes(page) ? page : 'home';
+}
+function Logo() {
+  return <a className="logo" href="#/home" aria-label="Steppe Scholars"><span className="logo-mark" aria-hidden="true"><i/><i/><i/></span><span className="logo-type">Steppe<span>Scholars</span></span></a>;
+}
+function Button({children,to='#/join',variant='primary',external=false}) {
+  return <a className={'button '+variant} href={to} target={external?'_blank':undefined} rel={external?'noreferrer':undefined}>{children}<span aria-hidden="true" className="arrow">↗</span></a>;
+}
+function TextLink({children,to,external=false}) {
+  return <a className="text-link" href={to} target={external?'_blank':undefined} rel={external?'noreferrer':undefined}>{children}<span aria-hidden="true">→</span></a>;
+}
+function Header({page,lang,setLang,t}) {
+  const [open,setOpen]=useState(false);
+  useEffect(()=>setOpen(false),[page]);
+  return <header className="header">
+    <div className="container navbar"><Logo/>
+      <nav id="nav-panel" className={'nav-panel '+(open?'is-open':'')} aria-label="Main navigation">
+        <div className="nav-links">{navigation.map((id,i)=><a key={id} href={'#/'+id} aria-current={page===id?'page':undefined} className={page===id?'current':''} onClick={()=>setOpen(false)}>{t.nav[i]}</a>)}</div>
+      </nav>
+      <div className="header-controls">
+        <div className="languages" aria-label="Language">{[['en','EN','English'],['kk','KZ','Қазақша'],['ru','RU','Русский']].map(([code,label,name])=><button type="button" title={name} aria-label={name} aria-pressed={lang===code} className={lang===code?'active':''} key={code} onClick={()=>{setLang(code);setOpen(false)}}>{label}</button>)}</div>
+        <button className="menu-button" type="button" onClick={()=>setOpen(!open)} aria-expanded={open} aria-controls="nav-panel" aria-label={open?t.ui.close:t.ui.menu}><span/><span/></button>
+      </div>
+    </div>
+  </header>;
 }
 
-function Logo() { return <a className="logo" href="#/home" aria-label="Steppe Scholars home"><span className="logo-mark"><i></i><i></i><i></i></span><span>Steppe<br/><b>Scholars</b></span></a>; }
-
-function LanguageToggle({ language, onChange }) {
-  const options = [['en', 'English'], ['kk', 'Қазақша'], ['ru', 'Русский']];
-  return <div className="language-toggle" aria-label="Choose language">{options.map(([code, label]) => <button key={code} onClick={() => onChange(code)} className={language === code ? 'active' : ''}>{label}</button>)}</div>;
+function PageHeading({title,text,tone="program"}) {
+  return <div className={"page-heading tone-"+tone}><div className="container"><h1>{title}</h1>{text&&<p className="page-lead">{text}</p>}</div></div>;
+}
+function Home({t}) {
+  return <>
+    <section className="home-hero">
+      <div className="container hero-layout">
+        <div className="hero-copy">
+          <p className="kicker">{t.hero.eyebrow}</p>
+          <h1>{t.hero.title}</h1>
+          <p className="lead">{t.hero.lead}</p>
+          <p className="language-note">{t.hero.proof}</p>
+          <p className="cohort-note"><strong>{t.ui.tentative}:</strong> {t.program.period}</p>
+          <div className="actions hero-actions"><Button to="#/join/student">{t.ui.applyStudent}</Button><Button to="#/join/instructor" variant="outline">{t.ui.applyInstructor}</Button></div>
+          <div className="hero-details"><TextLink to="#/program">{t.ui.program}</TextLink></div>
+        </div>
+        <figure className="hero-visual">
+          <div className="photo-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/DC-SCIMUN.jpg/1280px-DC-SCIMUN.jpg" alt={t.ui.photo} fetchPriority="high"/></div>
+          <figcaption><span>{t.ui.photo}</span> <a href="https://commons.wikimedia.org/wiki/File:DC-SCIMUN.jpg" target="_blank" rel="noreferrer">Scimun</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></figcaption>
+        </figure>
+      </div>
+      <div className="container">
+        <div className="hero-facts" aria-label={t.ui.format}>
+          {t.facts.slice(0,2).map(([value,label])=><div key={value}><strong>{value}</strong><span>{label}</span></div>)}
+        </div>
+      </div>
+    </section>
+    <section className="home-learning"><div className="container">
+      <div className="section-heading"><h2>{t.home.title}</h2><TextLink to="#/curriculum">{t.ui.explore}</TextLink></div>
+      <div className="learning-grid">{t.weeks.map((w,i)=><article key={w.title}><h3>{t.home.topics[i]}</h3><p>{w.summary}</p></article>)}</div>
+    </div></section>
+  </>;
+}
+function Program({t}) {
+  const p=t.program;
+  return <>
+    <PageHeading title={p.title} text={p.intro}/>
+    <div className="container program-content">
+      <section className="schedule-layout">
+        <div className="schedule-intro">
+          <p className="kicker">{t.ui.tentative}</p>
+          <h2>{p.period}</h2>
+          <p className="schedule-time">{p.time}</p>
+          <p className="muted">{p.dateNote}</p>
+        </div>
+        <div className="schedule-table" aria-label={t.ui.schedule}>
+          {t.weeks.map((w,i)=><div className="schedule-row" key={w.title}><span className="schedule-date">{p.dates[i]}</span><span>{w.title}</span></div>)}
+        </div>
+      </section>
+      <section className="program-rhythm">
+        <div className="section-heading"><h2>{p.rhythmTitle}</h2></div>
+        <p className="muted rhythm-intro">{p.overview} {p.short}</p>
+        <div className="rhythm-grid">{p.rhythm.map(([title,text],i)=><article key={title}><span className="rhythm-step">{i+1}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
+      </section>
+      <section className="program-bottom">
+        <article><h2>{p.showcaseTitle}</h2><p>{p.showcase}</p></article>
+        <article><h2>{t.ui.certificate}</h2><p>{p.certificate}</p></article>
+      </section>
+      <section className="program-faq">
+        <h2>{p.faqTitle}</h2>
+        <div className="faq-list">{p.faq.map(([question,answer])=><details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</div>
+      </section>
+    </div>
+  </>;
+}
+function Curriculum({t}) {
+  return <>
+    <PageHeading title={t.curriculum.title} text={t.curriculum.intro} tone="curriculum"/>
+    <div className="container curriculum-content">
+      {t.weeks.map((w,i)=><section className="curriculum-week" key={w.title} id={'week-'+(i+1)}>
+        <div className="week-heading"><span className="week-label">{t.ui.week} {i+1}</span><h2>{w.title}</h2></div>
+        <div className="session-grid">{w.sessions.map(([title,description,practice,assignment],j)=><article className="session" key={title}>
+          <p className="session-label">{t.ui.session} {i*2+j+1}</p><h3>{title}</h3><p>{description}</p>
+          <p className="practice"><strong>{t.ui.practice}: </strong>{practice}</p>{assignment&&<div className="assignment"><strong>{i===3&&j===1?t.ui.feedbackSurvey:t.ui.assignment}</strong><p>{assignment}</p></div>}
+        </article>)}</div>
+      </section>)}
+    </div>
+  </>;
+}
+function Person({name,role,photo,bio,qualifications,qualificationLabel,founder=false}) {
+  return <article className={'person '+(founder?'founder':'')}>
+    {photo&&<img className="person-photo" src={photo} alt={name}/>}
+    <div className="person-content"><h2>{name}</h2><p className="person-role">{role}</p>
+      {bio.map(p=><p className="person-bio" key={p}>{p}</p>)}
+      {!!qualifications?.length&&<details className="qualifications"><summary>{qualificationLabel}<span aria-hidden="true">+</span></summary><div className="qualification-list">{qualifications.map(([title,text])=><div key={title}><h3>{title}</h3><p>{text}</p></div>)}</div></details>}
+    </div>
+  </article>;
+}
+function About({t}) {
+  const a=t.about;
+  return <>
+    <PageHeading title={a.title} text={a.intro} tone="about"/>
+    <div className="container about-content">
+      <Person founder name={a.founderName} role={a.founderRole} photo={founderPhoto} bio={a.bio} qualifications={a.credentials} qualificationLabel={a.credentialsTitle}/>
+      <section className="about-mission"><h2>{a.missionTitle}</h2><p>{a.mission}</p></section>
+      <section className="team-section"><h2>{a.teamTitle}</h2><p className="muted team-intro">{a.teamIntro}</p>
+        <div className="team-grid">{a.team.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
+      </section>
+    </div>
+  </>;
+}
+function ApplyCard({entry,url,t,kind}) {
+  const destination=url||('mailto:'+siteConfig.email+'?subject='+encodeURIComponent(entry.subject));
+  return <article id={'apply-'+kind} className={'apply-card '+kind}>
+    <div className="apply-card-head"><h2>{entry.title}</h2><p>{entry.subtitle}</p><Button to={destination} variant={kind==='instructor'?'light':'primary'} external={Boolean(url)}>{url?(kind==='student'?t.ui.applyStudent:t.ui.applyInstructor):t.ui.interest}</Button></div>
+    <div className="apply-card-body">
+      <section><h3>{t.ui.eligibility}</h3><ul className="requirements">{entry.who.map(item=><li key={item}>{item}</li>)}</ul></section>
+      <section><h3>{t.ui.benefits}</h3><div className="benefits">{entry.benefits.map(([title,text])=><div key={title}><h4>{title}</h4><p>{text}</p></div>)}</div></section>
+      <section className="apply-process"><h3>{t.ui.process}</h3><ol>{entry.process.map(item=><li key={item}>{item}</li>)}</ol></section>
+      <Button to={destination} external={Boolean(url)}>{url?(kind==='student'?t.ui.applyStudent:t.ui.applyInstructor):t.ui.interest}</Button>
+    </div>
+  </article>;
 }
 
-function Navbar({ language, setLanguage, page }) {
-  const [open, setOpen] = useState(false);
-  const t = translations[language].nav;
-  useEffect(() => setOpen(false), [page]);
-  return <header className="site-header"><nav className="navbar container"><Logo/><button className="menu-button" aria-label="Toggle navigation" onClick={() => setOpen(!open)}>{open ? <Icons.close/> : <Icons.menu/>}</button><div className={`nav-panel ${open ? 'open' : ''}`}><div className="nav-links">{navigation.map((link) => <a className={page === link.id ? 'current' : ''} href={`#/${link.id}`} key={link.id}>{t[link.id]}</a>)}</div><LanguageToggle language={language} onChange={setLanguage}/><a className="button button-small" href={`#/${siteConfig.signupPage}`}>{translations[language].common.join}</a></div></nav></header>;
+function Join({t}) {
+  const j=t.join;
+  useEffect(()=>{const role=location.hash.split("/")[2];if(role==="student"||role==="instructor"){const frame=requestAnimationFrame(()=>document.getElementById("apply-"+role)?.scrollIntoView({block:"start"}));return ()=>cancelAnimationFrame(frame);}},[]);
+  return <>
+    <PageHeading title={j.title} text={j.intro} tone="join"/>
+    <div className="container join-content">
+      <div className="mobile-application-nav"><button type="button" onClick={()=>document.getElementById("apply-student")?.scrollIntoView({block:"start"})}>{t.ui.student} <span aria-hidden="true">↓</span></button><button type="button" onClick={()=>document.getElementById("apply-instructor")?.scrollIntoView({block:"start"})}>{t.ui.instructor} <span aria-hidden="true">↓</span></button></div>
+      <div className="application-grid"><ApplyCard entry={j.student} url={siteConfig.studentApplicationUrl} t={t} kind="student"/><ApplyCard entry={j.instructor} url={siteConfig.instructorApplicationUrl} t={t} kind="instructor"/></div>
+      <p className="join-note">{t.program.time}. {t.program.dateNote}</p>
+      <p className="join-note">{j.contactTitle} <a href={'mailto:'+siteConfig.email}>{siteConfig.email}</a></p>
+    </div>
+  </>;
 }
-
-function Button({ to = '#/join', children, kind = 'primary', external = false }) { return <a className={`button ${kind === 'secondary' ? 'button-secondary' : ''}`} href={to} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>{children}<Icons.arrow/></a>; }
-function Eyebrow({ children }) { return <p className="eyebrow"><span></span>{children}</p>; }
-function PageHero({ eyebrow, title, text, compact = false }) { return <section className={`page-hero ${compact ? 'compact' : ''}`}><div className="container"><Eyebrow>{eyebrow}</Eyebrow><h1>{title}</h1><p>{text}</p></div></section>; }
-function SectionHeading({ eyebrow, title, text }) { return <div className="section-heading"><Eyebrow>{eyebrow}</Eyebrow><h2>{title}</h2>{text && <p>{text}</p>}</div>; }
-function ExpandableText({ text, common, summary }) { const [open, setOpen] = useState(false); const shortText = summary || text.split(/(?<=[.!?])\s/)[0]; if (shortText === text) return <p>{text}</p>; return <div className="expandable-text"><p>{open ? text : shortText}</p><button type="button" onClick={() => setOpen(!open)}>{open ? common.showLess : common.readMore}<span>{open ? '−' : '+'}</span></button></div>; }
-function ExpandableList({ items, common, initiallyVisible = 5 }) { const [open, setOpen] = useState(false); const visibleItems = open ? items : items.slice(0, initiallyVisible); return <><ul className="check-list">{visibleItems.map(item => <li key={item}><span><Icons.check/></span>{item}</li>)}</ul>{items.length > initiallyVisible && <button className="text-button" type="button" onClick={() => setOpen(!open)}>{open ? common.showFewer : common.showAll}<span>{open ? '−' : '+'}</span></button>}</>; }
-
-function Home({ t }) {
-  return <><section className="hero"><div className="container hero-grid"><div className="hero-copy"><Eyebrow>{t.home.eyebrow}</Eyebrow><h1>{siteConfig.name}</h1><p className="hero-lead">{t.home.subtitle}</p><p className="hero-description">{t.home.description}</p><div className="button-row"><Button>{t.common.joinProgram}</Button><Button to="#/curriculum" kind="secondary">{t.common.exploreCurriculum}</Button></div><p className="pilot-note">{t.common.pilotNote}</p></div><div className="hero-art" aria-hidden="true"><div className="sun"></div><div className="mountain mountain-back"></div><div className="mountain mountain-front"></div><div className="path"></div><div className="hero-word">Speak<br/><em>forward</em></div></div></div></section><section className="section feature-section"><div className="container"><SectionHeading eyebrow={t.home.whatWeDoLabel} title={t.home.whatWeDo} text={t.home.whatWeDoText}/><div className="three-grid">{t.home.features.map((item, i) => <article className="feature-card" key={item.title}><span className="feature-number">0{i + 1}</span><h3>{item.title}</h3><p>{item.text}</p><span className="card-line"></span></article>)}</div></div></section><JoinBanner t={t}/><section className="impact-section"><div className="container impact-card"><div><Eyebrow>{t.home.impactLabel}</Eyebrow><h2>{t.home.impactTitle}</h2></div><p>{t.home.impactText}</p></div></section></>;
+function Footer({t}) {
+  return <footer className="footer"><div className="container footer-layout"><Logo/><div className="footer-contact"><a href={'mailto:'+siteConfig.email}>{siteConfig.email}</a>{siteConfig.instagramUrl&&siteConfig.instagramHandle&&<a href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">{siteConfig.instagramHandle}</a>}</div><span>© {new Date().getFullYear()} Steppe Scholars</span></div></footer>;
 }
-
-function Program({ t }) { const p = t.program; return <><PageHero eyebrow={p.eyebrow} title={p.title} text={p.intro}/><section className="section"><div className="container split-section"><div><SectionHeading eyebrow={p.overviewLabel} title={p.overviewTitle}/></div><div className="large-copy"><ExpandableText text={p.overviewText} common={t.common}/></div></div></section><section className="section warm-section"><div className="container"><SectionHeading eyebrow={p.formatLabel} title={p.formatTitle}/><div className="details-grid">{programDetails.map((detail) => <article className="detail-card" key={detail.key}><span>{detail.icon}</span><h3>{p.details[detail.key].label}</h3><p>{p.details[detail.key].value}</p></article>)}</div></div></section><section className="section"><div className="container activity-layout"><div className="activity-panel"><Eyebrow>{p.doLabel}</Eyebrow><h2>{p.doTitle}</h2><p>{p.doText}</p></div><div><ExpandableList items={p.activities} common={t.common}/></div></div></section><section className="section showcase-section"><div className="container showcase-card"><div><Eyebrow>{p.showcaseLabel}</Eyebrow><h2>{p.showcaseTitle}</h2><p>{p.showcaseText}</p></div><blockquote className="speech-card"><p>{p.showcaseQuote}</p></blockquote></div></section><div className="container schedule-note"><span>✦</span><p>{p.scheduleNote}</p></div><JoinBanner t={t}/></>;
+function App() {
+  const [lang,setLang]=useState(()=>{const saved=localStorage.getItem('steppe-language');return Object.hasOwn(translations,saved)?saved:'en';});
+  const page=usePage(),t=translations[lang];
+  useEffect(()=>{localStorage.setItem('steppe-language',lang);document.documentElement.lang=lang;document.title=(page==='home'?'Steppe Scholars':t.nav[navigation.indexOf(page)]+' | Steppe Scholars');},[lang,page,t]);
+  const Current={home:Home,program:Program,curriculum:Curriculum,about:About,join:Join}[page];
+  return <><Header page={page} lang={lang} setLang={setLang} t={t}/><main><Current t={t}/></main><Footer t={t}/></>;
 }
-
-function Curriculum({ t }) { const c = t.curriculum; return <><PageHero eyebrow={c.eyebrow} title={c.title} text={c.subtitle}/><section className="section curriculum-section"><div className="container"><SectionHeading eyebrow={c.moduleLabel} title={c.moduleTitle} text={c.moduleText}/><div className="curriculum-grid">{curriculumModules.map((module, index) => <article className="curriculum-card" key={module.key}><div className="module-top"><span>{String(index + 1).padStart(2, '0')}</span><i>{module.icon}</i></div><h3>{c.modules[module.key].title}</h3><ExpandableText text={c.modules[module.key].text} common={t.common}/></article>)}</div></div></section><section className="section outcome-section"><div className="container outcome-card"><div className="outcome-icon">✦</div><div><Eyebrow>{c.outcomeLabel}</Eyebrow><h2>{c.outcomeTitle}</h2><ExpandableText text={c.outcomeText} common={t.common}/></div></div></section><JoinBanner t={t}/></>;
-}
-
-function About({ t }) { const a = t.about; return <><PageHero eyebrow={a.eyebrow} title={a.title} text={a.intro}/><section className="section about-balance-section"><div className="container about-balance-grid"><article className="about-founder-panel"><div className="founder-identity"><div className="founder-photo"><img src={founderPhoto} alt="Amir Kuanyshev"/></div><div className="founder-copy"><Eyebrow>{a.founderLabel}</Eyebrow><h2>Amir Kuanyshev</h2><p className="founder-role">{a.founderRole}</p><p className="founder-bio">{a.founderBio}</p></div></div><div className="about-qualifications"><Eyebrow>{a.backgroundLabel}</Eyebrow><h3>{a.backgroundTitle}</h3><div className="qualifications-grid">{founderQualifications.map((q, index) => <article key={q.key}><span>{String(index + 1).padStart(2, '0')}</span><p>{a.qualifications[q.key]}</p></article>)}</div></div></article><section className="about-team-panel"><SectionHeading eyebrow={a.teamLabel} title={a.teamTitle} text={a.teamText}/><div className="team-grid">{teamRoles.map(role => <article className="team-card" key={role.key}><div className="team-avatar">?</div><p className="team-coming">{a.comingSoon}</p><h3>{a.team[role.key].role}</h3><dl><div><dt>{a.nameLabel}</dt><dd>{a.team[role.key].name}</dd></div><div><dt>{a.languagesLabel}</dt><dd>{a.team[role.key].languages}</dd></div><div className="team-responsibility"><dt>{a.responsibilityLabel}</dt><dd>{a.team[role.key].responsibilities}</dd></div></dl></article>)}</div></section></div></section></>;
-}
-
-function Join({ t }) { const j = t.join; return <><PageHero eyebrow={j.eyebrow} title={j.title} text={j.intro}/><section className="section"><div className="container join-grid"><div className="join-card"><Eyebrow>{j.signupLabel}</Eyebrow><h2>{j.signupTitle}</h2><p>{j.signupText}</p><Button to={siteConfig.googleFormUrl} external>{j.button}</Button><p className="link-note">{j.formNote}</p></div><div className="steps"><Eyebrow>{j.stepsLabel}</Eyebrow><h2>{j.stepsTitle}</h2>{j.steps.map((step, i) => <div className="step" key={step}><span>{i + 1}</span><p>{step}</p></div>)}</div></div></section><section className="section contact-section"><div className="container"><SectionHeading eyebrow={j.contactLabel} title={j.contactTitle} text={j.contactText}/><div className="contact-grid"><a href={`mailto:${siteConfig.email}`} className="contact-card"><span><Icons.mail/></span><div><small>{j.emailLabel}</small><strong>{siteConfig.email}</strong></div><Icons.arrow/></a><a href={siteConfig.instagramUrl} className="contact-card" target="_blank" rel="noreferrer"><span><Icons.instagram/></span><div><small>{j.instagramLabel}</small><strong>{siteConfig.instagramHandle}</strong></div><Icons.arrow/></a></div></div></section></>;
-}
-
-function JoinBanner({ t }) { return <section className="join-banner"><div className="container"><div><Eyebrow>{t.common.takeStep}</Eyebrow><h2>{t.common.ready}</h2></div><Button>{t.common.signUp}</Button></div></section>; }
-
-function Footer({ t }) { return <footer className="footer"><div className="container footer-grid"><div><Logo/><p>{t.footer.description}</p></div><div><p className="footer-label">{t.footer.navigate}</p>{navigation.map(link => <a href={`#/${link.id}`} key={link.id}>{t.nav[link.id]}</a>)}</div><div><p className="footer-label">{t.footer.contact}</p><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><a href={siteConfig.instagramUrl}>{siteConfig.instagramHandle}</a></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} {siteConfig.name}</span><span>{t.footer.note}</span></div></footer>; }
-
-function App() { const [language, setLanguage] = useState(() => localStorage.getItem('steppe-language') || 'en'); const page = usePage(); const t = translations[language]; useEffect(() => { localStorage.setItem('steppe-language', language); document.documentElement.lang = language; }, [language]); const pages = { home: Home, program: Program, curriculum: Curriculum, about: About, join: Join }; const CurrentPage = pages[page] || Home; return <><Navbar language={language} setLanguage={setLanguage} page={page}/><main><CurrentPage t={t}/></main><Footer t={t}/></>; }
-
-createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>);
+createRoot(document.getElementById('root')).render(<StrictMode><App/></StrictMode>);
