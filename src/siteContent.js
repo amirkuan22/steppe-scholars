@@ -1,9 +1,9 @@
-// Program details and translations. Replace the application URLs with published responder links when ready.
+// Program details, published respondent URLs, and translations.
 export const siteConfig = {
   name: 'Steppe Scholars',
   email: 'SteppeScholarskz@gmail.com',
-  studentApplicationUrl: '',
-  instructorApplicationUrl: '',
+  studentApplicationUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdqqv0tuUCzkV2gH-oqpDJcqs9-xtv0foXsFEurBSXyoOdbLQ/viewform?usp=publish-editor',
+  instructorApplicationUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfOwSph7oIW4ouhP3H0j9IPeYnCiWbckZ113Rpd9Z0KrttY7g/viewform?usp=publish-editor',
   instagramHandle: '',
   instagramUrl: '',
   signupPage: 'join',
@@ -44,20 +44,20 @@ export const translations = {
       "photo": "Assy Plateau, Almaty Region",
       "photoCredit": "Photo: Islam Mirsaitov · Wikimedia Commons · CC BY-SA 4.0",
       "course": "All eight sessions",
-      "applicationNote": "Applications are being prepared. Express your interest by email and we’ll share the application link when it opens.",
+      "applicationNote": "Apply using the student or instructor form below.",
       "status": "First cohort in development",
       "more": "Program information",
       "team": "Help shape the founding team",
-      "notAccredited": "Certificates are issued by Steppe Scholars and are not accredited qualifications.",
+      "notAccredited": "Certificates are issued by Steppe Scholars.",
       "about": "About Steppe Scholars",
       "close": "Close navigation"
     },
     "hero": {
       "eyebrow": "A youth-led initiative for Kazakhstan",
-      "title": "Skills to lead beyond the classroom.",
-      "lead": "A free four-week program in public speaking, diplomacy, finance, entrepreneurship and leadership.",
-      "body": "For students aged 13–17 in Kazakhstan. Learn from guided workshops, apply your skills to real-world scenarios and build something of your own.",
-      "proof": "Primarily Russian instruction, with English-language practice."
+      "title": "Public speaking, diplomacy and beyond.",
+      "lead": "Free online workshops for students aged 13–17 in Kazakhstan.",
+      "body": "Develop practical skills through discussion, hands-on exercises and competition-inspired activities.",
+      "proof": "Taught mainly in Russian, with English-language practice."
     },
     "facts": [
       [
@@ -78,13 +78,19 @@ export const translations = {
       ]
     ],
     "home": {
-      "title": "A practical education, not another lecture.",
+      "title": "What you'll learn",
       "intro": "Learn through speaking, negotiation, budgeting, pitching and teamwork. Every week builds toward a final project you can explain, defend and take pride in.",
       "missionTitle": "Talent is everywhere. Opportunity should be too.",
       "mission": "Steppe Scholars was created to make skills often learned through competitive activities and specialized programs more accessible to students in Kazakhstan. We bring that experience into a free, interactive course.",
       "applyTitle": "Find your place in Steppe Scholars.",
       "studentText": "Build confidence, prepare for competitions, and create a project for your portfolio.",
-      "instructorText": "Lead workshops, mentor younger students, and gain practical leadership and teaching experience."
+      "instructorText": "Lead workshops, mentor younger students, and gain practical leadership and teaching experience.",
+      "topics": [
+        "Public speaking",
+        "Diplomacy & negotiation",
+        "Finance & entrepreneurship",
+        "Leadership & problem solving"
+      ]
     },
     "weeks": [
       {
@@ -154,8 +160,8 @@ export const translations = {
     ],
     "program": {
       "title": "The program",
-      "intro": "Eight live workshops over four weeks, complete with practice, feedback, assignments and a collaborative final project.",
-      "overview": "All students complete the same comprehensive curriculum. Teaching is mainly in Russian with English-language elements; basic English comprehension is required, but fluent English and previous competition experience are not.",
+      "intro": "Live online workshops, practical assignments and a paired final project.",
+      "overview": "Our workshops combine short explanations with guided activities, preparation time and feedback. Everyone follows the same curriculum.",
       "details": [
         [
           "Format",
@@ -197,7 +203,7 @@ export const translations = {
         "Feb 20–21"
       ],
       "time": "Saturdays & Sundays · 17:00–18:30 Kazakhstan time (UTC+5)",
-      "dateNote": "Proposed dates: January 30–February 21, 2027. The final schedule and joining information will be confirmed before the program starts.",
+      "dateNote": "Proposed schedule. Exact dates and joining instructions will be confirmed before enrollment.",
       "rhythmTitle": "How each session works",
       "rhythm": [
         [
@@ -219,26 +225,26 @@ export const translations = {
       ],
       "showcaseTitle": "The final project",
       "showcase": "In pairs, identify a community problem and develop a solution backed by evidence. Each team chooses its presentation structure, with equal speaking time. Explain the problem, audience, evidence and solution; then outline three actions, necessary resources, risks and how success will be measured.",
-      "certificate": "Students who attend at least six of eight sessions receive a Steppe Scholars completion certificate. Instructors who complete their responsibilities receive an instructor certificate."
+      "certificate": "Students who attend at least six of eight sessions receive a Steppe Scholars completion certificate. Instructors who complete their responsibilities receive an instructor certificate.",
+      "period": "January 30 – February 21, 2027",
+      "short": "No prior competition experience or fluent English required."
     },
     "curriculum": {
-      "title": "Four weeks. Eight workshops.",
-      "intro": "A single comprehensive curriculum. Each session builds on the previous one, with short teaching segments, practical work and feedback.",
+      "title": "Curriculum",
+      "intro": "Explore the eight workshops and their practical exercises.",
       "outcomeTitle": "What you will be able to do",
       "outcome": "Structure and deliver stronger speeches, ask constructive questions, negotiate with purpose, evaluate financial and business decisions, and present a practical solution. You can take these skills into competitions, interviews, school projects and future academic or professional opportunities."
     },
     "about": {
-      "title": "Why Steppe Scholars exists",
-      "intro": "An independent youth-led initiative designed to make practical skills education more accessible to students across Kazakhstan.",
+      "title": "Meet the team",
+      "intro": "Steppe Scholars is a youth-led initiative making practical skills education more accessible to students in Kazakhstan.",
       "founderName": "Amir Kuanyshev",
       "founderRole": "Founder & Director",
       "storyTitle": "Meet the founder",
       "bio": [
-        "Amir Kuanyshev is a Kazakh-American high school student in the United States. Having moved to America at a young age, Amir understands the challenges of adapting to a new environment and has maintained a close connection to his Kazakh heritage and community.",
-        "Through competitive Model United Nations, he developed the ability to research unfamiliar issues, negotiate with others, communicate under pressure and defend proposals. Mentoring younger delegates helped him understand that these skills can be learned and strengthened with the right guidance, even by students who are initially hesitant to speak.",
-        "His interests in finance, entrepreneurship and international affairs, combined with his experience in Kazakhstan and the United States, shaped Steppe Scholars. Amir founded the initiative to offer students access to practical education and confidence-building opportunities regardless of whether their schools have well-established competitive programs."
+        "I moved from Kazakhstan to the United States at a young age and have stayed connected to my community. Through Model UN and mentoring younger delegates, I learned how much confidence, communication and preparation can change a student's experience. My interests in finance and international affairs helped me shape Steppe Scholars into a program where students can practice these skills regardless of the opportunities available at their own schools."
       ],
-      "credentialsTitle": "Relevant experience & achievements",
+      "credentialsTitle": "Qualifications & experience",
       "credentialsIntro": "The program’s curriculum draws on direct experience in public speaking, diplomacy, mentoring and finance.",
       "credentials": [
         [
@@ -258,8 +264,8 @@ export const translations = {
           "First place in the ACTR Russian Olympiad in Virginia. Cross-cultural experience in Kazakhstan and the United States informs the program’s accessible approach to communication."
         ]
       ],
-      "teamTitle": "How the team will work",
-      "teamIntro": "Steppe Scholars is building a small founding team. Directors will collaborate across functions and also contribute to teaching; these are areas of responsibility, not confirmed appointments.",
+      "teamTitle": "Directors & instructors",
+      "teamIntro": "We are building our founding team. Directors and instructors will work together across these four areas:",
       "team": [
         [
           "Curriculum",
@@ -279,7 +285,8 @@ export const translations = {
         ]
       ],
       "missionTitle": "Our approach",
-      "mission": "Make learning accessible, practical and measurable. Students will be encouraged to ask questions, take initiative and apply what they learn. We will document participation, feedback and student work responsibly and share outcomes only with appropriate permission."
+      "mission": "Make learning accessible, practical and measurable. Students will be encouraged to ask questions, take initiative and apply what they learn. We will document participation, feedback and student work responsibly and share outcomes only with appropriate permission.",
+      "roleLabel": "Team responsibilities"
     },
     "join": {
       "title": "Join Steppe Scholars",
@@ -322,7 +329,7 @@ export const translations = {
         "who": [
           "Motivated high school or university students interested in mentoring others",
           "Strong communication, reliability and the ability to teach primarily in Russian; basic English required",
-          "Ready to complete training, work with a team and lead sessions or small groups"
+          "Available for two 2-hour training sessions before the program, and ready to lead workshops or small groups"
         ],
         "benefits": [
           [
@@ -344,7 +351,7 @@ export const translations = {
         ],
         "process": [
           "Submit one introductory video (up to 60 seconds).",
-          "Share relevant activities or accomplishments and an optional short written response. No interview or teaching demonstration required."
+          "Share relevant activities or accomplishments and a short written response if you wish (both optional). No interview or teaching demonstration required."
         ],
         "subject": "Steppe Scholars instructor application"
       },
@@ -385,20 +392,20 @@ export const translations = {
       "photo": "Плато Ассы, Алматинская область",
       "photoCredit": "Фото: Ислам Мирсаитов · Wikimedia Commons · CC BY-SA 4.0",
       "course": "Все восемь занятий",
-      "applicationNote": "Мы готовим формы заявок. Напишите нам, чтобы выразить интерес и получить ссылку после открытия приёма.",
+      "applicationNote": "Подайте заявку ученика или преподавателя ниже.",
       "status": "Мы готовим первый поток",
       "more": "Информация о программе",
       "team": "Присоединитесь к команде",
-      "notAccredited": "Сертификаты выдаёт Steppe Scholars; они не являются аккредитованными квалификациями.",
+      "notAccredited": "Сертификаты выдаёт Steppe Scholars.",
       "about": "О Steppe Scholars",
       "close": "Закрыть меню"
     },
     "hero": {
       "eyebrow": "Молодёжная инициатива для Казахстана",
-      "title": "Навыки лидера за пределами школы.",
-      "lead": "Бесплатная четырёхнедельная программа по публичным выступлениям, дипломатии, финансам, предпринимательству и лидерству.",
-      "body": "Для школьников 13–17 лет в Казахстане. Учитесь на интерактивных занятиях, применяйте навыки в практических ситуациях и создайте собственный проект.",
-      "proof": "Занятия преимущественно на русском языке с элементами английского."
+      "title": "Публичные выступления, дипломатия и другие навыки",
+      "lead": "Бесплатные онлайн-занятия для школьников 13–17 лет в Казахстане.",
+      "body": "Развивайте практические навыки через обсуждения, упражнения и задания по формату соревнований.",
+      "proof": "Занятия преимущественно на русском языке с практикой английского."
     },
     "facts": [
       [
@@ -419,13 +426,19 @@ export const translations = {
       ]
     ],
     "home": {
-      "title": "Практическое образование, а не просто лекции.",
+      "title": "Чему вы научитесь",
       "intro": "Учитесь через выступления, переговоры, бюджетирование, презентации и командную работу. Каждая неделя приближает вас к итоговому проекту.",
       "missionTitle": "Таланты есть везде. Возможности тоже должны быть.",
       "mission": "Steppe Scholars создана, чтобы сделать навыки, которые часто развиваются на соревнованиях и специализированных программах, доступнее для школьников Казахстана. Мы предлагаем этот опыт в бесплатном интерактивном формате.",
       "applyTitle": "Найдите своё место в Steppe Scholars.",
       "studentText": "Развивайте уверенность, готовьтесь к соревнованиям и создайте проект для портфолио.",
-      "instructorText": "Ведите занятия, помогайте младшим ученикам и приобретайте практический опыт лидерства и преподавания."
+      "instructorText": "Ведите занятия, помогайте младшим ученикам и приобретайте практический опыт лидерства и преподавания.",
+      "topics": [
+        "Публичные выступления",
+        "Дипломатия и переговоры",
+        "Финансы и предпринимательство",
+        "Лидерство и решение проблем"
+      ]
     },
     "weeks": [
       {
@@ -495,8 +508,8 @@ export const translations = {
     ],
     "program": {
       "title": "Программа",
-      "intro": "Восемь интерактивных занятий за четыре недели: практика, обратная связь, задания и совместный итоговый проект.",
-      "overview": "Все ученики проходят одну комплексную программу. Обучение преимущественно на русском языке с элементами английского. Нужно базовое понимание английского; свободное владение и опыт соревнований не обязательны.",
+      "intro": "Онлайн-занятия, практические задания и итоговый проект в парах.",
+      "overview": "Занятия включают краткие объяснения, практические упражнения, время на подготовку и обратную связь. Все ученики проходят одну программу.",
       "details": [
         [
           "Формат",
@@ -538,7 +551,7 @@ export const translations = {
         "20–21 фев."
       ],
       "time": "Суббота и воскресенье · 17:00–18:30 по времени Казахстана (UTC+5)",
-      "dateNote": "Предварительные даты: 30 января – 21 февраля 2027 года. Окончательное расписание и данные для подключения будут подтверждены до начала программы.",
+      "dateNote": "Предварительное расписание. Точные даты и данные для подключения подтвердим до зачисления.",
       "rhythmTitle": "Как проходит занятие",
       "rhythm": [
         [
@@ -560,24 +573,24 @@ export const translations = {
       ],
       "showcaseTitle": "Итоговый проект",
       "showcase": "В паре определите общественную проблему и разработайте решение на основе доказательств. Формат выступления выбирает команда, время распределяется поровну. Объясните проблему, аудиторию, доказательства и решение; затем предложите три действия, ресурсы, риски и критерии успеха.",
-      "certificate": "Ученики, посетившие минимум шесть из восьми занятий, получают сертификат Steppe Scholars. Преподаватели, выполнившие свои обязанности, получают сертификат преподавателя."
+      "certificate": "Ученики, посетившие минимум шесть из восьми занятий, получают сертификат Steppe Scholars. Преподаватели, выполнившие свои обязанности, получают сертификат преподавателя.",
+      "period": "30 января – 21 февраля 2027 года",
+      "short": "Опыт соревнований и свободное владение английским не обязательны."
     },
     "curriculum": {
-      "title": "Четыре недели. Восемь занятий.",
-      "intro": "Единая комплексная программа. Каждое занятие опирается на предыдущее и сочетает объяснение, практику и обратную связь.",
+      "title": "Учебный план",
+      "intro": "Восемь занятий с практическими упражнениями.",
       "outcomeTitle": "Чему вы научитесь",
       "outcome": "Строить убедительные выступления, задавать конструктивные вопросы, вести переговоры, оценивать финансовые и деловые решения и представлять практические идеи. Эти навыки пригодятся на соревнованиях, собеседованиях, в школьных проектах, учёбе и работе."
     },
     "about": {
-      "title": "Почему существует Steppe Scholars",
-      "intro": "Независимая молодёжная инициатива, расширяющая доступ школьников Казахстана к практическому образованию.",
+      "title": "Наша команда",
+      "intro": "Steppe Scholars — молодёжная инициатива, которая делает практическое образование доступнее для школьников Казахстана.",
       "founderName": "Амир Куанышев",
       "founderRole": "Основатель и директор",
       "storyTitle": "Об основателе",
       "bio": [
-        "Амир Куанышев — казахско-американский старшеклассник, обучающийся в США. Переехав в Америку в раннем возрасте, он понимает трудности адаптации к новой среде и сохраняет тесную связь с казахским наследием и сообществом.",
-        "Благодаря соревнованиям Модели ООН Амир научился изучать незнакомые вопросы, вести переговоры, выступать под давлением и защищать свои предложения. Наставничество младших делегатов показало ему, что эти навыки можно развивать при правильной поддержке, даже когда ученики поначалу стесняются выступать.",
-        "Интерес к финансам, предпринимательству и международным отношениям вместе с опытом в Казахстане и США сформировали идею Steppe Scholars. Амир создал инициативу, чтобы школьники могли получать практическое образование и развивать уверенность независимо от доступности специализированных программ в их школах."
+        "Я вырос в Казахстане и в раннем возрасте переехал в США. Благодаря Модели ООН и наставничеству младших делегатов я понял, как уверенность, коммуникация и подготовка помогают ученикам развиваться. Мой интерес к финансам и международным отношениям помог создать Steppe Scholars — программу, где школьники могут практиковать эти навыки независимо от возможностей своей школы."
       ],
       "credentialsTitle": "Опыт и достижения",
       "credentialsIntro": "Учебная программа опирается на практический опыт выступлений, дипломатии, наставничества и финансов.",
@@ -599,8 +612,8 @@ export const translations = {
           "Первое место на олимпиаде ACTR по русскому языку в штате Вирджиния. Межкультурный опыт в Казахстане и США помогает создать доступную программу."
         ]
       ],
-      "teamTitle": "Как будет работать команда",
-      "teamIntro": "Мы формируем небольшую команду. Директора будут сотрудничать по всем направлениям и участвовать в преподавании; это направления работы, а не утверждённые назначения.",
+      "teamTitle": "Директора и преподаватели",
+      "teamIntro": "Мы формируем нашу команду. Директора и преподаватели будут совместно работать по четырём направлениям:",
       "team": [
         [
           "Учебная программа",
@@ -620,7 +633,8 @@ export const translations = {
         ]
       ],
       "missionTitle": "Наш подход",
-      "mission": "Доступное, практическое и измеримое обучение. Мы поощряем вопросы, инициативу и применение навыков; ответственно документируем участие, обратную связь и работы учеников и публикуем результаты только с необходимого разрешения."
+      "mission": "Доступное, практическое и измеримое обучение. Мы поощряем вопросы, инициативу и применение навыков; ответственно документируем участие, обратную связь и работы учеников и публикуем результаты только с необходимого разрешения.",
+      "roleLabel": "Направления работы"
     },
     "join": {
       "title": "Присоединяйтесь к Steppe Scholars",
@@ -663,7 +677,7 @@ export const translations = {
         "who": [
           "Мотивированные старшеклассники или студенты, заинтересованные в наставничестве",
           "Коммуникабельность, ответственность и умение преподавать преимущественно на русском; базовый английский",
-          "Готовность пройти подготовку, работать в команде и вести занятия или малые группы"
+          "Готовность пройти два двухчасовых занятия по подготовке до начала программы и вести занятия или малые группы"
         ],
         "benefits": [
           [
@@ -685,7 +699,7 @@ export const translations = {
         ],
         "process": [
           "Отправьте одно короткое видео о себе (до 60 секунд).",
-          "Укажите достижения или активности и по желанию короткий письменный ответ. Собеседование или пробный урок не требуются."
+          "При желании укажите достижения и ответьте на короткий вопрос (оба поля необязательны). Собеседование и пробный урок не требуются."
         ],
         "subject": "Steppe Scholars: заявка преподавателя"
       },
@@ -726,20 +740,20 @@ export const translations = {
       "photo": "Ассы үстірті, Алматы облысы",
       "photoCredit": "Фото: Ислам Мирсаитов · Wikimedia Commons · CC BY-SA 4.0",
       "course": "Сегіз сабақ",
-      "applicationNote": "Өтінім формалары дайындалып жатыр. Қызығушылық білдіріп, қабылдау ашылған кезде сілтеме алу үшін бізге жазыңыз.",
+      "applicationNote": "Төмендегі оқушы немесе оқытушы өтінімін толтырыңыз.",
       "status": "Алғашқы топ дайындалуда",
       "more": "Бағдарлама туралы ақпарат",
       "team": "Командаға қосылыңыз",
-      "notAccredited": "Сертификаттарды Steppe Scholars береді; олар аккредиттелген біліктілік болып саналмайды.",
+      "notAccredited": "Сертификаттарды Steppe Scholars береді.",
       "about": "Steppe Scholars туралы",
       "close": "Мәзірді жабу"
     },
     "hero": {
       "eyebrow": "Қазақстанға арналған жастар бастамасы",
-      "title": "Мектептен тыс көшбасшылық дағдылары.",
-      "lead": "Көпшілік алдында сөйлеу, дипломатия, қаржы, кәсіпкерлік және көшбасшылық бойынша төрт апталық тегін бағдарлама.",
-      "body": "Қазақстандағы 13–17 жастағы оқушыларға арналған. Интерактивті сабақтарда үйреніңіз, дағдыларыңызды тәжірибеде қолданыңыз және өз жобаңызды жасаңыз.",
-      "proof": "Сабақтар негізінен орыс тілінде, ағылшын тілінің элементтерімен өтеді."
+      "title": "Көпшілік алдында сөйлеу, дипломатия және басқа дағдылар",
+      "lead": "Қазақстандағы 13–17 жастағы оқушыларға арналған тегін онлайн сабақтар.",
+      "body": "Талқылаулар, практикалық жаттығулар және жарыс форматындағы тапсырмалар арқылы дағдыларды дамытыңыз.",
+      "proof": "Сабақтар негізінен орыс тілінде, ағылшын тілі практикасымен өтеді."
     },
     "facts": [
       [
@@ -760,13 +774,19 @@ export const translations = {
       ]
     ],
     "home": {
-      "title": "Жай дәріс емес, практикалық білім.",
+      "title": "Нені үйренесіз",
       "intro": "Сөйлеу, келіссөз, бюджеттеу, таныстырылым және командалық жұмыс арқылы үйреніңіз. Әр апта қорытынды жобаға жақындатады.",
       "missionTitle": "Талант барлық жерде бар. Мүмкіндік те болуы тиіс.",
       "mission": "Steppe Scholars жарыстар мен мамандандырылған бағдарламалар арқылы қалыптасатын дағдыларды Қазақстан оқушыларына қолжетімді ету үшін құрылды. Біз бұл тәжірибені тегін, интерактивті форматта ұсынамыз.",
       "applyTitle": "Steppe Scholars бағдарламасындағы өз орныңызды табыңыз.",
       "studentText": "Сенімділікті дамытыңыз, жарыстарға дайындалыңыз және портфолиоға жоба жасаңыз.",
-      "instructorText": "Сабақ өткізіңіз, кіші оқушыларға көмектесіңіз және көшбасшылық пен оқыту тәжірибесін жинаңыз."
+      "instructorText": "Сабақ өткізіңіз, кіші оқушыларға көмектесіңіз және көшбасшылық пен оқыту тәжірибесін жинаңыз.",
+      "topics": [
+        "Көпшілік алдында сөйлеу",
+        "Дипломатия және келіссөз",
+        "Қаржы және кәсіпкерлік",
+        "Көшбасшылық және мәселе шешу"
+      ]
     },
     "weeks": [
       {
@@ -836,8 +856,8 @@ export const translations = {
     ],
     "program": {
       "title": "Бағдарлама",
-      "intro": "Төрт аптадағы сегіз интерактивті сабақ: тәжірибе, кері байланыс, тапсырмалар және бірлескен қорытынды жоба.",
-      "overview": "Барлық оқушылар ортақ кешенді бағдарламаны өтеді. Оқыту негізінен орыс тілінде, ағылшын тілі элементтерімен жүргізіледі. Ағылшын тілін базалық деңгейде түсіну қажет, бірақ тілді еркін меңгеру және жарыс тәжірибесі міндетті емес.",
+      "intro": "Тікелей онлайн сабақтар, практикалық тапсырмалар және жұптық қорытынды жоба.",
+      "overview": "Сабақтар қысқа түсіндірулер, практикалық тапсырмалар, дайындық уақыты мен кері байланысты қамтиды. Барлық оқушылар бір оқу бағдарламасымен оқиды.",
       "details": [
         [
           "Формат",
@@ -879,7 +899,7 @@ export const translations = {
         "20–21 ақп."
       ],
       "time": "Сенбі және жексенбі · Қазақстан уақытымен 17:00–18:30 (UTC+5)",
-      "dateNote": "Алдын ала күндер: 2027 жылғы 30 қаңтар – 21 ақпан. Нақты кесте мен қосылу деректері бағдарлама басталғанға дейін расталады.",
+      "dateNote": "Алдын ала кесте. Нақты күндер мен қосылу деректері қабылдауға дейін расталады.",
       "rhythmTitle": "Әр сабақ қалай өтеді",
       "rhythm": [
         [
@@ -901,24 +921,24 @@ export const translations = {
       ],
       "showcaseTitle": "Қорытынды жоба",
       "showcase": "Жұппен қоғамдық мәселені анықтап, дәлелге негізделген шешім әзірлеңіз. Таныстырылым форматын топ таңдайды, сөйлеу уақыты тең бөлінеді. Мәселені, аудиторияны, дәлел мен шешімді түсіндіріп, үш әрекет, ресурстар, тәуекел және табыс өлшемдерін ұсыныңыз.",
-      "certificate": "Сегіз сабақтың кемінде алтауына қатысқан оқушылар Steppe Scholars сертификатын алады. Міндеттерін орындаған оқытушылар оқытушы сертификатын алады."
+      "certificate": "Сегіз сабақтың кемінде алтауына қатысқан оқушылар Steppe Scholars сертификатын алады. Міндеттерін орындаған оқытушылар оқытушы сертификатын алады.",
+      "period": "2027 жылғы 30 қаңтар – 21 ақпан",
+      "short": "Жарыс тәжірибесі мен ағылшын тілін еркін меңгеру міндетті емес."
     },
     "curriculum": {
-      "title": "Төрт апта. Сегіз сабақ.",
-      "intro": "Біртұтас кешенді бағдарлама. Әр сабақ алдыңғысына сүйеніп, түсіндіру, тәжірибе және кері байланысты қамтиды.",
+      "title": "Оқу жоспары",
+      "intro": "Сегіз сабақ және олардың практикалық жаттығулары.",
       "outcomeTitle": "Сіз не үйренесіз",
       "outcome": "Дәлелді сөз құрастыру, сындарлы сұрақ қою, келіссөз жүргізу, қаржылық және бизнес шешімдерді бағалау, практикалық шешім ұсыну. Бұл дағдылар жарыстарда, сұхбаттарда, мектеп жобаларында, оқуда және жұмыста пайдалы."
     },
     "about": {
-      "title": "Steppe Scholars не үшін құрылды",
-      "intro": "Қазақстандағы оқушылардың практикалық білімге қолжетімділігін кеңейтетін тәуелсіз жастар бастамасы.",
+      "title": "Біздің команда",
+      "intro": "Steppe Scholars — Қазақстандағы оқушыларға практикалық білімді қолжетімді ететін жастар бастамасы.",
       "founderName": "Амир Қуанышев",
       "founderRole": "Негізін қалаушы және директор",
       "storyTitle": "Негізін қалаушы туралы",
       "bio": [
-        "Амир Қуанышев — АҚШ-та оқитын қазақ-америкалық жоғары сынып оқушысы. Америкаға жас кезінде көшіп барғандықтан, ол жаңа ортаға бейімделудің қиындықтарын түсінеді және қазақ мұрасы мен қауымдастығымен тығыз байланысын сақтайды.",
-        "БҰҰ моделі жарыстары арқылы Амир жаңа мәселелерді зерттеуді, келіссөз жүргізуді, қысым жағдайында сөйлеуді және ұсыныстарды қорғауды үйренді. Жас делегаттарға тәлімгерлік ету оған дұрыс қолдау арқылы бастапқыда ұялатын оқушылардың да осы дағдыларды дамыта алатынын көрсетті.",
-        "Қаржыға, кәсіпкерлікке және халықаралық қатынастарға қызығушылығы, Қазақстан мен АҚШ-тағы тәжірибесі Steppe Scholars идеясын қалыптастырды. Ол оқушыларға мектебінде арнайы бағдарламалардың бар-жоғына қарамастан практикалық білім алып, сенімділікті дамыту мүмкіндігін ұсыну үшін бастаманы құрды."
+        "Мен Қазақстанда өсіп, жас кезімде АҚШ-қа көшіп бардым. БҰҰ моделі мен жас делегаттарға тәлімгерлік ету арқылы сенімділік, қарым-қатынас және дайындықтың оқушыларға қаншалықты көмектесетінін түсіндім. Қаржы мен халықаралық қатынастарға қызығушылығым мектептегі мүмкіндіктеріне қарамастан оқушыларға осы дағдыларды тәжірибеде қолдануға мүмкіндік беретін Steppe Scholars бағдарламасын құруға көмектесті."
       ],
       "credentialsTitle": "Тәжірибе және жетістіктер",
       "credentialsIntro": "Бағдарлама көпшілік алдында сөйлеу, дипломатия, тәлімгерлік және қаржы салаларындағы практикалық тәжірибеге негізделеді.",
@@ -940,8 +960,8 @@ export const translations = {
           "Вирджиния штатындағы ACTR орыс тілі олимпиадасында бірінші орын. Қазақстан мен АҚШ-тағы мәдениетаралық тәжірибе қолжетімді бағдарлама жасауға көмектеседі."
         ]
       ],
-      "teamTitle": "Команда қалай жұмыс істейді",
-      "teamIntro": "Шағын бастапқы команда құрылуда. Директорлар барлық бағыттар бойынша бірлесіп жұмыс істеп, сабақ береді; бұл бекітілген тағайындаулар емес, жауапкершілік бағыттары.",
+      "teamTitle": "Директорлар мен оқытушылар",
+      "teamIntro": "Біз бастапқы командамызды құрып жатырмыз. Директорлар мен оқытушылар төрт бағытта бірлесіп жұмыс істейді:",
       "team": [
         [
           "Оқу бағдарламасы",
@@ -961,7 +981,8 @@ export const translations = {
         ]
       ],
       "missionTitle": "Біздің тәсіліміз",
-      "mission": "Қолжетімді, практикалық және өлшенетін білім. Оқушыларға сұрақ қою, бастама көтеру және үйренген дағдыларды қолдану ұсынылады; қатысу, кері байланыс және жұмыстар жауапкершілікпен құжатталады, нәтижелер тиісті рұқсатпен ғана жарияланады."
+      "mission": "Қолжетімді, практикалық және өлшенетін білім. Оқушыларға сұрақ қою, бастама көтеру және үйренген дағдыларды қолдану ұсынылады; қатысу, кері байланыс және жұмыстар жауапкершілікпен құжатталады, нәтижелер тиісті рұқсатпен ғана жарияланады.",
+      "roleLabel": "Жұмыс бағыттары"
     },
     "join": {
       "title": "Steppe Scholars бағдарламасына қосылыңыз",
@@ -1004,7 +1025,7 @@ export const translations = {
         "who": [
           "Тәлімгерлікке қызығатын жоғары сынып оқушылары немесе студенттер",
           "Жақсы қарым-қатынас, жауапкершілік, негізінен орыс тілінде оқыта алу және базалық ағылшын",
-          "Даярлықтан өтуге, топпен жұмыс істеуге және сабақтарды немесе шағын топтарды жүргізуге дайындық"
+          "Бағдарлама басталғанға дейін екі екі сағаттық даярлық сабағына қатысуға және сабақтарды немесе шағын топтарды жүргізуге дайын болу"
         ],
         "benefits": [
           [
@@ -1026,7 +1047,7 @@ export const translations = {
         ],
         "process": [
           "Өзіңіз туралы бір қысқа бейне жіберіңіз (60 секундқа дейін).",
-          "Жетістіктеріңіз бен іс-шараларыңыз туралы жазыңыз және қаласаңыз қысқа жауап беріңіз. Сұхбат немесе сынақ сабақ талап етілмейді."
+          "Қалауыңыз бойынша жетістіктеріңізді көрсетіп, қысқа сұраққа жауап беріңіз (екеуі де міндетті емес). Сұхбат немесе сынақ сабағы талап етілмейді."
         ],
         "subject": "Steppe Scholars: оқытушы өтінімі"
       },
