@@ -33,8 +33,8 @@ function Header({page,lang,setLang,t}) {
   </header>;
 }
 
-function PageHeading({title,text}) {
-  return <div className="page-heading"><div className="container"><h1>{title}</h1>{text&&<p className="page-lead">{text}</p>}</div></div>;
+function PageHeading({title,text,tone="program"}) {
+  return <div className={"page-heading tone-"+tone}><div className="container"><h1>{title}</h1>{text&&<p className="page-lead">{text}</p>}</div></div>;
 }
 function Home({t}) {
   return <>
@@ -47,6 +47,12 @@ function Home({t}) {
           <p className="language-note">{t.hero.proof}</p>
           <div className="actions"><Button>{t.ui.join}</Button><TextLink to="#/program">{t.ui.program}</TextLink></div>
         </div>
+        <figure className="hero-visual">
+          <div className="photo-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/DC-SCIMUN.jpg/1280px-DC-SCIMUN.jpg" alt={t.ui.photo} fetchPriority="high"/></div>
+          <figcaption><span>{t.ui.photo}</span> <a href="https://commons.wikimedia.org/wiki/File:DC-SCIMUN.jpg" target="_blank" rel="noreferrer">Scimun</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></figcaption>
+        </figure>
+      </div>
+      <div className="container">
         <div className="hero-facts" aria-label={t.ui.format}>
           {t.facts.slice(0,2).map(([value,label])=><div key={value}><strong>{value}</strong><span>{label}</span></div>)}
         </div>
@@ -88,13 +94,13 @@ function Program({t}) {
 }
 function Curriculum({t}) {
   return <>
-    <PageHeading title={t.curriculum.title} text={t.curriculum.intro}/>
+    <PageHeading title={t.curriculum.title} text={t.curriculum.intro} tone="curriculum"/>
     <div className="container curriculum-content">
       {t.weeks.map((w,i)=><section className="curriculum-week" key={w.title} id={'week-'+(i+1)}>
         <div className="week-heading"><span className="week-label">{t.ui.week} {i+1}</span><h2>{w.title}</h2></div>
-        <div className="session-grid">{w.sessions.map(([title,description,practice],j)=><article className="session" key={title}>
+        <div className="session-grid">{w.sessions.map(([title,description,practice,assignment],j)=><article className="session" key={title}>
           <p className="session-label">{t.ui.session} {i*2+j+1}</p><h3>{title}</h3><p>{description}</p>
-          <p className="practice"><strong>{t.ui.practice}: </strong>{practice}</p>
+          <p className="practice"><strong>{t.ui.practice}: </strong>{practice}</p>{assignment&&<div className="assignment"><strong>{t.ui.assignment}</strong><p>{assignment}</p></div>}
         </article>)}</div>
       </section>)}
     </div>
@@ -112,7 +118,7 @@ function Person({name,role,photo,bio,qualifications,qualificationLabel,founder=f
 function About({t}) {
   const a=t.about;
   return <>
-    <PageHeading title={a.title} text={a.intro}/>
+    <PageHeading title={a.title} text={a.intro} tone="about"/>
     <div className="container about-content">
       <Person founder name={a.founderName} role={a.founderRole} photo={founderPhoto} bio={a.bio} qualifications={a.credentials} qualificationLabel={a.credentialsTitle}/>
       <section className="team-section"><h2>{a.teamTitle}</h2><p className="muted team-intro">{a.teamIntro}</p>
@@ -137,7 +143,7 @@ function ApplyCard({entry,url,t,kind}) {
 function Join({t}) {
   const j=t.join;
   return <>
-    <PageHeading title={j.title} text={j.intro}/>
+    <PageHeading title={j.title} text={j.intro} tone="join"/>
     <div className="container join-content">
       <div className="mobile-application-nav"><button type="button" onClick={()=>document.getElementById("apply-student")?.scrollIntoView({block:"start"})}>{t.ui.student} <span aria-hidden="true">↓</span></button><button type="button" onClick={()=>document.getElementById("apply-instructor")?.scrollIntoView({block:"start"})}>{t.ui.instructor} <span aria-hidden="true">↓</span></button></div>
       <div className="application-grid"><ApplyCard entry={j.student} url={siteConfig.studentApplicationUrl} t={t} kind="student"/><ApplyCard entry={j.instructor} url={siteConfig.instructorApplicationUrl} t={t} kind="instructor"/></div>
