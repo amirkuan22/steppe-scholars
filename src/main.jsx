@@ -121,6 +121,7 @@ function About({t}) {
     <PageHeading title={a.title} text={a.intro} tone="about"/>
     <div className="container about-content">
       <Person founder name={a.founderName} role={a.founderRole} photo={founderPhoto} bio={a.bio} qualifications={a.credentials} qualificationLabel={a.credentialsTitle}/>
+      <section className="about-mission"><h2>{a.missionTitle}</h2><p>{a.mission}</p></section>
       <section className="team-section"><h2>{a.teamTitle}</h2><p className="muted team-intro">{a.teamIntro}</p>
         <div className="team-grid">{a.team.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
       </section>
