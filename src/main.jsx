@@ -100,7 +100,7 @@ function Curriculum({t}) {
         <div className="week-heading"><span className="week-label">{t.ui.week} {i+1}</span><h2>{w.title}</h2></div>
         <div className="session-grid">{w.sessions.map(([title,description,practice,assignment],j)=><article className="session" key={title}>
           <p className="session-label">{t.ui.session} {i*2+j+1}</p><h3>{title}</h3><p>{description}</p>
-          <p className="practice"><strong>{t.ui.practice}: </strong>{practice}</p>{assignment&&<div className="assignment"><strong>{t.ui.assignment}</strong><p>{assignment}</p></div>}
+          <p className="practice"><strong>{t.ui.practice}: </strong>{practice}</p>{assignment&&<div className="assignment"><strong>{i===3&&j===1?t.ui.feedbackSurvey:t.ui.assignment}</strong><p>{assignment}</p></div>}
         </article>)}</div>
       </section>)}
     </div>
