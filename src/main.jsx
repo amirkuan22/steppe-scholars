@@ -123,7 +123,7 @@ function About({t}) {
 }
 function ApplyCard({entry,url,t,kind}) {
   const destination=url||('mailto:'+siteConfig.email+'?subject='+encodeURIComponent(entry.subject));
-  return <article className={'apply-card '+kind}>
+  return <article id={'apply-'+kind} className={'apply-card '+kind}>
     <div className="apply-card-head"><h2>{entry.title}</h2><p>{entry.subtitle}</p><Button to={destination} variant={kind==='instructor'?'light':'primary'} external={Boolean(url)}>{url?t.ui.apply:t.ui.interest}</Button></div>
     <div className="apply-card-body">
       <section><h3>{t.ui.eligibility}</h3><ul className="requirements">{entry.who.map(item=><li key={item}>{item}</li>)}</ul></section>
@@ -139,6 +139,7 @@ function Join({t}) {
   return <>
     <PageHeading title={j.title} text={j.intro}/>
     <div className="container join-content">
+      <div className="mobile-application-nav"><button type="button" onClick={()=>document.getElementById("apply-student")?.scrollIntoView({block:"start"})}>{t.ui.student} <span aria-hidden="true">↓</span></button><button type="button" onClick={()=>document.getElementById("apply-instructor")?.scrollIntoView({block:"start"})}>{t.ui.instructor} <span aria-hidden="true">↓</span></button></div>
       <div className="application-grid"><ApplyCard entry={j.student} url={siteConfig.studentApplicationUrl} t={t} kind="student"/><ApplyCard entry={j.instructor} url={siteConfig.instructorApplicationUrl} t={t} kind="instructor"/></div>
       <p className="join-note">{t.program.time}. {t.program.dateNote}</p>
       <p className="join-note">{j.contactTitle} <a href={'mailto:'+siteConfig.email}>{siteConfig.email}</a></p>
