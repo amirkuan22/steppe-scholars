@@ -120,3 +120,12 @@ h1,h2,h3,h4,p,figure{margin:0}h1,h2{font-family:var(--serif);font-weight:500;let
 @media(max-width:800px){.header .nav-panel{margin-left:0}.header-controls{margin-left:auto}.header .languages button{min-height:34px;padding:5px 7px}.header .languages{padding:2px}.header .menu-button{width:40px;height:40px}}
 @media(max-width:600px){.header .navbar{gap:9px}.header-controls{gap:8px}.cohort-note{margin-top:13px}.hero-actions{margin-top:13px;gap:8px}.hero-actions .button{gap:5px;min-height:44px;font-size:13px;padding-inline:10px}.hero-details{margin-top:8px}.program-faq{margin-top:21px}.faq-list summary{font-size:14px}.faq-list details p{font-size:14px}.header .logo-type{font-size:15px}}
 @media(max-width:370px){.header .navbar{gap:6px}.header-controls{gap:6px}.header .languages button{padding-inline:5px}.header .menu-button{width:36px}.header .logo{gap:6px}}
+
+/* Align the five shared content rows in each paired week; mobile retains natural flow. */
+@supports (grid-template-rows:subgrid){
+  @media(min-width:601px){
+    .session-grid{row-gap:0;grid-auto-rows:auto}
+    .session{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:0;align-items:stretch}
+    .session .assignment{align-self:stretch}
+  }
+}
