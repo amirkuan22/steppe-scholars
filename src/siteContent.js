@@ -51,7 +51,8 @@ export const translations = {
       "notAccredited": "Certificates are issued by Steppe Scholars.",
       "about": "About Steppe Scholars",
       "close": "Close navigation",
-      "assignment": "Assignment"
+      "assignment": "Assignment",
+      "feedbackSurvey": "Feedback survey"
     },
     "hero": {
       "eyebrow": "A youth-led initiative for Kazakhstan",
@@ -162,7 +163,7 @@ export const translations = {
             "Final showcase",
             "Bring together communication, research, teamwork, financial reasoning and leadership by explaining and defending your proposed community solution.",
             "Present the problem, audience, evidence, solution, three actions, resources, risks and success measures. Both partners speak approximately equally, receive feedback and respond to questions.",
-            "Complete a short final reflection. No additional homework."
+            "Share your experience and suggestions in a short program feedback survey. No additional homework."
           ]
         ]
       }
@@ -251,7 +252,7 @@ export const translations = {
       "founderRole": "Founder & Director",
       "storyTitle": "Meet the founder",
       "bio": [
-        "I’m Amir Kuanyshev, a Kazakh-American student with a passion for public speaking, international affairs and finance. I moved from Kazakhstan to the United States at a young age and have maintained a strong connection to Kazakhstan. Through competitive Model UN and mentoring younger delegates, I’ve seen how confidence and practical skills can transform a student’s opportunities. I created Steppe Scholars to make those opportunities more accessible to students in Kazakhstan."
+        "I’m Amir Kuanyshev, a Kazakh-American student with a passion for public speaking, international affairs and business. I moved from Kazakhstan to the United States at a young age and have maintained a strong connection to Kazakhstan. Through competitive Model UN and mentoring younger delegates, I’ve seen how confidence and practical skills can transform a student’s opportunities. I created Steppe Scholars to make those opportunities more accessible to students in Kazakhstan."
       ],
       "credentialsTitle": "Qualifications & experience",
       "credentialsIntro": "The program’s curriculum draws on direct experience in public speaking, diplomacy, mentoring and finance.",
@@ -416,7 +417,8 @@ export const translations = {
       "notAccredited": "Сертификаты выдаёт Steppe Scholars.",
       "about": "О Steppe Scholars",
       "close": "Закрыть меню",
-      "assignment": "Домашнее задание"
+      "assignment": "Домашнее задание",
+      "feedbackSurvey": "Опрос о программе"
     },
     "hero": {
       "eyebrow": "Молодёжная инициатива для Казахстана",
@@ -527,7 +529,7 @@ export const translations = {
             "Итоговая презентация",
             "Объединим коммуникацию, исследование, командную работу, финансовое мышление и лидерство, представив и защитив решение общественной проблемы.",
             "Представить проблему, аудиторию, доказательства, решение, три действия, ресурсы, риски и критерии успеха. Оба партнёра выступают примерно поровну, получают обратную связь и отвечают на вопросы.",
-            "Завершить короткую итоговую рефлексию. Дополнительного домашнего задания нет."
+            "Поделиться впечатлениями и предложениями в коротком опросе о программе. Дополнительного домашнего задания нет."
           ]
         ]
       }
@@ -616,7 +618,7 @@ export const translations = {
       "founderRole": "Основатель и директор",
       "storyTitle": "Об основателе",
       "bio": [
-        "Меня зовут Амир Куанышев, я казахско-американский школьник, увлечённый публичными выступлениями, международными отношениями и финансами. Я переехал из Казахстана в США в раннем возрасте и сохраняю тесную связь с Казахстаном. Участие в Модели ООН и наставничество младших делегатов показали мне, как уверенность и практические навыки расширяют возможности школьников. Я создал Steppe Scholars, чтобы сделать эти возможности доступнее для учеников Казахстана."
+        "Меня зовут Амир Куанышев, я казахско-американский школьник, увлечённый публичными выступлениями, международными отношениями и бизнесом. Я переехал из Казахстана в США в раннем возрасте и сохраняю тесную связь с Казахстаном. Участие в Модели ООН и наставничество младших делегатов показали мне, как уверенность и практические навыки расширяют возможности школьников. Я создал Steppe Scholars, чтобы сделать эти возможности доступнее для учеников Казахстана."
       ],
       "credentialsTitle": "Опыт и достижения",
       "credentialsIntro": "Учебная программа опирается на практический опыт выступлений, дипломатии, наставничества и финансов.",
@@ -781,7 +783,8 @@ export const translations = {
       "notAccredited": "Сертификаттарды Steppe Scholars береді.",
       "about": "Steppe Scholars туралы",
       "close": "Мәзірді жабу",
-      "assignment": "Үй тапсырмасы"
+      "assignment": "Үй тапсырмасы",
+      "feedbackSurvey": "Кері байланыс сауалнамасы"
     },
     "hero": {
       "eyebrow": "Қазақстанға арналған жастар бастамасы",
@@ -892,7 +895,7 @@ export const translations = {
             "Қорытынды таныстырылым",
             "Коммуникация, зерттеу, топтық жұмыс, қаржылық ойлау және көшбасшылықты біріктіріп, қоғамдық мәселенің шешімін таныстырамыз әрі қорғаймыз.",
             "Мәселені, аудиторияны, дәлелді, шешімді, үш әрекетті, ресурстарды, тәуекелді және табыс өлшемдерін түсіндіру. Екі серіктес шамамен тең сөйлеп, кері байланыс алып, сұрақтарға жауап береді.",
-            "Қысқа қорытынды рефлексияны аяқтау. Қосымша үй тапсырмасы жоқ."
+            "Бағдарлама туралы әсерлеріңіз бен ұсыныстарыңызды қысқа сауалнамада бөлісіңіз. Қосымша үй тапсырмасы жоқ."
           ]
         ]
       }
@@ -981,7 +984,7 @@ export const translations = {
       "founderRole": "Негізін қалаушы және директор",
       "storyTitle": "Негізін қалаушы туралы",
       "bio": [
-        "Менің атым Амир Қуанышев, мен көпшілік алдында сөйлеуге, халықаралық қатынастарға және қаржыға қызығатын қазақ-америкалық оқушымын. Жас кезімде Қазақстаннан АҚШ-қа көшіп, Қазақстанмен тығыз байланысымды сақтап келемін. БҰҰ моделі жарыстары мен жас делегаттарға тәлімгерлік ету сенімділік пен практикалық дағдылардың оқушыларға жаңа мүмкіндіктер ашатынын көрсетті. Қазақстандық оқушыларға осы мүмкіндіктерді қолжетімді ету үшін Steppe Scholars бағдарламасын құрдым."
+        "Менің атым Амир Қуанышев, мен көпшілік алдында сөйлеуге, халықаралық қатынастарға және бизнеске қызығатын қазақ-америкалық оқушымын. Жас кезімде Қазақстаннан АҚШ-қа көшіп, Қазақстанмен тығыз байланысымды сақтап келемін. БҰҰ моделі жарыстары мен жас делегаттарға тәлімгерлік ету сенімділік пен практикалық дағдылардың оқушыларға жаңа мүмкіндіктер ашатынын көрсетті. Қазақстандық оқушыларға осы мүмкіндіктерді қолжетімді ету үшін Steppe Scholars бағдарламасын құрдым."
       ],
       "credentialsTitle": "Тәжірибе және жетістіктер",
       "credentialsIntro": "Бағдарлама көпшілік алдында сөйлеу, дипломатия, тәлімгерлік және қаржы салаларындағы практикалық тәжірибеге негізделеді.",
