@@ -105,13 +105,13 @@ export const translations = {
             "Welcome, confidence & speech preparation",
             "Meet the group and learn techniques to manage nerves and prepare for a speech. Explore how a hook, claim, evidence and conclusion work together, and why these skills matter in presentations, interviews and competitions.",
             "Introduce yourself, try a short speaking exercise and receive supportive feedback.",
-            "Prepare a 30–45-second speech on a chosen or assigned topic. Brief notes are welcome at this stage."
+            "Prepare a 30–45-second speech on a chosen or assigned topic, using a clear claim and supporting evidence. Brief notes are welcome at this stage."
           ],
           [
             "Persuasive speaking & delivery",
             "Learn how to research a topic, build persuasive arguments and address counterarguments. Compare two speeches to see how vocal emphasis, pacing and body language affect delivery, then explore memorization and improvisation techniques.",
             "Analyze what makes a speech effective, improve a weak argument and practice delivering it naturally.",
-            "Improve a provided short speech using the persuasive structure and delivery techniques learned in class."
+            "Analyze a provided short speech, identify what weakens its argument, and revise it using stronger evidence, counterarguments and delivery techniques."
           ]
         ]
       },
@@ -123,13 +123,13 @@ export const translations = {
             "Negotiation, diplomacy & problem-solving",
             "Learn three practical skills: negotiation, diplomacy and problem-solving. Explore how competing interests, trade-offs and thoughtful questions affect decisions in Model UN and other collaborative settings.",
             "In a simulated city council, teams negotiate how to fund community needs, draft a resolution (joint proposal), choose representatives to defend it, ask challenging questions and vote on the strongest solution.",
-            "Record a 45–60-second response to a resolution and bring a few research notes for the next discussion."
+            "Record a 45–60-second speech supporting or challenging the class resolution. Research barriers to digital education from a stakeholder's perspective and explore potential solutions for the next session."
           ],
           [
             "Applied diplomacy & real-world solutions",
             "Review why a resolution gained support, how questions exposed gaps and how negotiation could improve. Learn to represent different perspectives and support proposals with evidence.",
             "Represent students, schools or other stakeholders in a discussion on digital education access. Use your research to negotiate a shared solution and explain the compromise.",
-            "In a few sentences, describe your contribution, one compromise and what you would improve."
+            "Evaluate your team's resolution: explain a compromise you contributed to, assess how it influenced the proposal, and suggest how you would improve the negotiation or solution."
           ]
         ]
       },
@@ -141,13 +141,13 @@ export const translations = {
             "Personal finance & budgeting",
             "Understand budgeting, needs versus wants, emergency savings, opportunity cost and basic financial risk. Learn to weigh competing priorities when money is limited.",
             "Create a hypothetical budget using fictional amounts in tenge, adapt it to an unexpected expense and explain the trade-offs.",
-            "Work through a provided budget scenario, adjust it for an unexpected expense and explain your decisions in a short paragraph."
+            "Complete a hypothetical budgeting challenge, revise your budget in response to an unexpected expense, and justify your trade-offs between spending priorities and savings."
           ],
           [
             "Entrepreneurship & business decisions",
             "Learn how businesses address customer needs, create value, calculate revenue, costs, profit and break-even, and evaluate risk.",
             "Develop and pitch a business or social-impact idea in teams. Vote on whether you would hypothetically invest in each idea and explain your decision.",
-            "Finish the business or project plan started in class, including a hypothetical budget and one way to reduce risk."
+            "Refine the business or project plan started in class, including a realistic hypothetical budget, a key risk, and how you would address it."
           ]
         ]
       },
@@ -159,7 +159,7 @@ export const translations = {
             "Leadership & community problem-solving",
             "Learn how to define a community problem, identify an audience, find credible evidence and design a practical solution. Consider the resources required, possible risks and how to measure success.",
             "Work with a partner to develop a project proposal and rehearse a presentation with approximately equal speaking time.",
-            "Finalize your one-page project plan and practice the presentation with your partner."
+            "Finalize your one-page community project plan, including your proposed actions, resources and measures of success. Rehearse the presentation with your partner."
           ],
           [
             "Final showcase",
@@ -496,13 +496,13 @@ export const translations = {
             "Знакомство, уверенность и подготовка речи",
             "Познакомимся с группой и освоим приёмы борьбы с волнением и подготовки к выступлению. Разберём, как связаны вступление, тезис, доказательства и заключение, и почему эти навыки важны для презентаций, собеседований и соревнований.",
             "Представимся, выполним короткое упражнение на выступление и получим конструктивную обратную связь.",
-            "Подготовить речь на 30–45 секунд на выбранную или заданную тему. На этом этапе можно использовать краткие заметки."
+            "Подготовить речь на 30–45 секунд на выбранную или заданную тему с чётким тезисом и подтверждающими доказательствами. На этом этапе можно использовать краткие заметки."
           ],
           [
             "Убедительная речь и подача",
             "Научимся исследовать тему, строить убедительные аргументы и отвечать на контраргументы. Сравним два выступления и разберём влияние интонации, темпа и языка тела, а также приёмы запоминания и импровизации.",
             "Разберём признаки эффективной речи, улучшим слабый аргумент и потренируемся выступать естественно.",
-            "Улучшить готовый образец короткой речи, применяя изученные приёмы аргументации и подачи."
+            "Проанализировать готовый образец короткой речи, выявить слабые стороны аргументации и улучшить её с помощью убедительных доказательств, контраргументов и приёмов подачи."
           ]
         ]
       },
@@ -514,13 +514,13 @@ export const translations = {
             "Переговоры, дипломатия и решение проблем",
             "Освоим три практических навыка: переговоры, дипломатию и решение проблем. Узнаем, как разные интересы, компромиссы и продуманные вопросы влияют на решения в Модели ООН и других коллективных обсуждениях.",
             "В имитации городского совета команды распределят средства между общественными нуждами, составят резолюцию (совместное предложение), выберут представителей для её защиты, зададут вопросы и проголосуют за лучшее решение.",
-            "Записать выступление на 45–60 секунд о резолюции и подготовить несколько заметок по теме следующего обсуждения."
+            "Записать речь на 45–60 секунд в поддержку или против резолюции класса. Исследовать препятствия к доступу к цифровому образованию с позиции одной из заинтересованных сторон и рассмотреть возможные решения к следующему занятию."
           ],
           [
             "Прикладная дипломатия и реальные решения",
             "Разберём, почему резолюция получила поддержку, как вопросы выявили её недостатки и как улучшить переговоры. Научимся представлять разные точки зрения и подкреплять предложения доказательствами.",
             "Представляя интересы учеников, школ или других участников, обсудим доступ к цифровому образованию. На основе исследования согласуем решение и объясним компромисс.",
-            "В нескольких предложениях описать свой вклад, один компромисс и то, что можно улучшить."
+            "Оценить резолюцию своей команды: объяснить компромисс, в достижении которого вы участвовали, оценить его влияние на предложение и предложить, как улучшить переговоры или решение."
           ]
         ]
       },
@@ -532,13 +532,13 @@ export const translations = {
             "Личные финансы и бюджет",
             "Изучим бюджетирование, потребности и желания, резервные сбережения, альтернативную стоимость и основные финансовые риски. Научимся расставлять приоритеты при ограниченном бюджете.",
             "Составим условный бюджет на вымышленных суммах в тенге, скорректируем его при непредвиденных расходах и объясним свои решения.",
-            "Решить готовую задачу по бюджету, пересмотреть его при непредвиденных расходах и кратко объяснить свои решения."
+            "Выполнить задачу по условному бюджету, пересмотреть его с учётом непредвиденных расходов и обосновать выбор между приоритетными расходами и сбережениями."
           ],
           [
             "Предпринимательство и бизнес-решения",
             "Узнаем, как компании отвечают на потребности клиентов, создают ценность, рассчитывают выручку, расходы, прибыль и точку безубыточности, а также оценивают риски.",
             "В командах разработаем и представим бизнес-идею или социальный проект. Проголосуем, стали бы мы условно инвестировать в каждую идею, и объясним своё решение.",
-            "Завершить начатый на занятии план бизнеса или проекта, включив условный бюджет и один способ снизить риск."
+            "Доработать начатый на занятии план бизнеса или проекта, включив реалистичный условный бюджет, ключевой риск и способ его снизить."
           ]
         ]
       },
@@ -550,7 +550,7 @@ export const translations = {
             "Лидерство и общественные проекты",
             "Научимся определять общественную проблему, выявлять аудиторию, искать достоверные доказательства и разрабатывать практическое решение. Учтём ресурсы, риски и показатели успеха.",
             "В паре разработаем проектное предложение и отрепетируем презентацию, распределив время выступления примерно поровну.",
-            "Завершить одностраничный план проекта и отрепетировать презентацию с партнёром."
+            "Завершить одностраничный план общественного проекта, указав действия, ресурсы и показатели успеха. Отрепетировать презентацию с партнёром."
           ],
           [
             "Итоговая презентация",
@@ -887,13 +887,13 @@ export const translations = {
             "Танысу, сенімділік және сөз дайындау",
             "Топпен танысып, толқуды жеңу және сөз сөйлеуге дайындалу тәсілдерін меңгереміз. Кіріспе, тезис, дәлел және қорытындының байланысын, бұл дағдылардың таныстырылым, сұхбат және жарыстардағы маңызын талдаймыз.",
             "Өзімізді таныстырып, қысқа сөйлеу жаттығуын орындап, сындарлы кері байланыс аламыз.",
-            "Таңдалған немесе берілген тақырып бойынша 30–45 секундтық сөз дайындау. Бұл кезеңде қысқа жазбаларды қолдануға болады."
+            "Таңдалған немесе берілген тақырып бойынша нақты тезис пен оны негіздейтін дәлелі бар 30–45 секундтық сөз дайындау. Бұл кезеңде қысқа жазбаларды қолдануға болады."
           ],
           [
             "Сенімді сөз сөйлеу және жеткізу",
             "Тақырыпты зерттеуді, сенімді дәлел құруды және қарсы уәжге жауап беруді үйренеміз. Екі сөз сөйлеу үлгісін салыстырып, дауыс екпіні, қарқын, дене тілі, жаттау және импровизация тәсілдерін қарастырамыз.",
             "Тиімді сөздің ерекшеліктерін талдап, әлсіз дәлелді жақсартамыз және табиғи сөйлеуді жаттықтырамыз.",
-            "Сабақта үйренген дәлелдеу және сөйлеу тәсілдерін қолданып, дайын қысқа сөз үлгісін жақсарту."
+            "Дайын қысқа сөз үлгісін талдап, аргументтің әлсіз тұстарын анықтау және сенімді дәлел, қарсы уәж, сөйлеу тәсілдері арқылы оны жетілдіру."
           ]
         ]
       },
@@ -905,13 +905,13 @@ export const translations = {
             "Келіссөз, дипломатия және мәселе шешу",
             "Үш практикалық дағдыны меңгереміз: келіссөз, дипломатия және мәселе шешу. БҰҰ моделі мен басқа топтық талқылауларда әртүрлі мүдделер, ымыра және ойластырылған сұрақтар шешімге қалай әсер ететінін қарастырамыз.",
             "Қалалық кеңес үлгісінде топтар қоғамдық қажеттіліктерге қаражат бөліп, қарар (ортақ ұсыныс) әзірлейді, оны қорғайтын өкілдерді таңдайды, сұрақ қойып, үздік шешімге дауыс береді.",
-            "Қарар туралы 45–60 секундтық сөзді бейнежазбаға түсіріп, келесі талқылау тақырыбы бойынша бірнеше жазба дайындау."
+            "Сынып қабылдаған қарарды қолдайтын немесе оған қарсы 45–60 секундтық сөзді бейнежазбаға түсіру. Келесі сабаққа мүдделі тараптың көзқарасымен цифрлық білімге қолжетімділік кедергілерін зерттеп, ықтимал шешімдерді қарастыру."
           ],
           [
             "Қолданбалы дипломатия және нақты шешімдер",
             "Қарардың неліктен қолдау тапқанын, сұрақтардың кемшіліктерді қалай ашқанын және келіссөзді қалай жақсартуға болатынын талдаймыз. Әртүрлі көзқарасты білдіріп, ұсынысты дәлелмен негіздеуді үйренеміз.",
             "Оқушылар, мектептер немесе басқа тараптардың мүддесін білдіріп, цифрлық білімге қолжетімділікті талқылаймыз. Зерттеуге сүйеніп, ортақ шешімге келіп, ымыраны түсіндіреміз.",
-            "Бірнеше сөйлеммен өз үлесіңізді, бір ымыраны және нені жақсартуға болатынын сипаттау."
+            "Топтың қарарын бағалау: өзіңіз үлес қосқан ымыраны түсіндіріп, оның ұсынысқа әсерін бағалау және келіссөзді немесе шешімді қалай жақсартуға болатынын ұсыну."
           ]
         ]
       },
@@ -923,13 +923,13 @@ export const translations = {
             "Жеке қаржы және бюджет",
             "Бюджеттеу, қажеттілік пен қалау, төтенше жағдайға жинақ, балама құн және қаржылық тәуекел негіздерін үйренеміз. Қаражат шектеулі болғанда басымдықтарды анықтаймыз.",
             "Теңгемен берілген ойдан шығарылған сомалармен шартты бюджет құрып, күтпеген шығынға қарай түзетеміз және таңдауымызды түсіндіреміз.",
-            "Дайын бюджет тапсырмасын орындап, күтпеген шығынға қарай бюджетті түзету және шешімдеріңізді қысқаша түсіндіру."
+            "Шартты бюджет тапсырмасын орындап, күтпеген шығынға байланысты бюджетті түзету және шығын басымдықтары мен жинақ арасындағы таңдауыңызды негіздеу."
           ],
           [
             "Кәсіпкерлік және бизнес шешімдері",
             "Кәсіпорындардың клиент қажеттілігін анықтауын, құндылық қалыптастыруын, түсім, шығын, пайда және өзін-өзі ақтау шегін есептеуін, тәуекелді бағалауын үйренеміз.",
             "Топпен бизнес-идея немесе әлеуметтік жоба әзірлеп, таныстырамыз. Әр идеяға шартты түрде инвестиция салу-салмау туралы дауыс беріп, шешімімізді түсіндіреміз.",
-            "Сабақта басталған бизнес немесе жоба жоспарын шартты бюджетпен және тәуекелді азайтудың бір тәсілімен аяқтау."
+            "Сабақта басталған бизнес немесе жоба жоспарын нақты шартты бюджетпен, негізгі тәуекелмен және оны азайту тәсілімен толықтыру."
           ]
         ]
       },
@@ -941,7 +941,7 @@ export const translations = {
             "Көшбасшылық және қауымдастық жобалары",
             "Қоғамдық мәселені анықтауды, аудиторияны белгілеуді, сенімді дәлел іздеуді және практикалық шешім әзірлеуді үйренеміз. Қажетті ресурстарды, тәуекелдерді және табыс өлшемдерін ескереміз.",
             "Жұппен жоба ұсынысын әзірлеп, сөйлеу уақытын шамамен тең бөліп, таныстырылымды жаттықтырамыз.",
-            "Бір беттік жоба жоспарын аяқтап, серіктеспен таныстырылымды жаттықтыру."
+            "Ұсынылған әрекеттерді, ресурстарды және табыс өлшемдерін қамтитын бір беттік қоғамдық жоба жоспарын аяқтау. Серіктеспен таныстырылымды жаттықтыру."
           ],
           [
             "Қорытынды таныстырылым",
