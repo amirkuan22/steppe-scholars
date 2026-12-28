@@ -52,7 +52,9 @@ export const translations = {
       "about": "About Steppe Scholars",
       "close": "Close navigation",
       "assignment": "After class",
-      "feedbackSurvey": "Feedback survey"
+      "feedbackSurvey": "Feedback survey",
+      "applyStudent": "Apply as a student",
+      "applyInstructor": "Apply as an instructor"
     },
     "hero": {
       "eyebrow": "A youth-led initiative for Kazakhstan",
@@ -109,7 +111,7 @@ export const translations = {
             "Persuasive speaking & delivery",
             "Learn how to research a topic, build persuasive arguments and address counterarguments. Compare two speeches to see how vocal emphasis, pacing and body language affect delivery, then explore memorization and improvisation techniques.",
             "Analyze what makes a speech effective, improve a weak argument and practice delivering it naturally.",
-            "Give a provided sample speech a makeover: identify three weaknesses, rewrite it (100–140 words) and mark three delivery cues."
+            "Improve a provided short speech using the persuasive structure and delivery techniques learned in class."
           ]
         ]
       },
@@ -121,7 +123,7 @@ export const translations = {
             "Negotiation, diplomacy & problem-solving",
             "Learn three practical skills: negotiation, diplomacy and problem-solving. Explore how competing interests, trade-offs and thoughtful questions affect decisions in Model UN and other collaborative settings.",
             "In a simulated city council, teams negotiate how to fund community needs, draft a resolution (joint proposal), choose representatives to defend it, ask challenging questions and vote on the strongest solution.",
-            "Record a 45–60-second response to a resolution. For the next discussion, bring one relevant fact, one group's need and a possible solution."
+            "Record a 45–60-second response to a resolution and bring a few research notes for the next discussion."
           ],
           [
             "Applied diplomacy & real-world solutions",
@@ -237,7 +239,30 @@ export const translations = {
       "showcase": "In pairs, identify a community problem and develop a solution backed by evidence. Each team chooses its presentation structure, with equal speaking time. Explain the problem, audience, evidence and solution; then outline three actions, necessary resources, risks and how success will be measured.",
       "certificate": "Students who attend at least six of eight sessions receive a Steppe Scholars completion certificate. Instructors who complete their responsibilities receive an instructor certificate.",
       "period": "January 30 – February 21, 2027",
-      "short": "No prior competition experience or fluent English required."
+      "short": "No prior competition experience or fluent English required.",
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need prior experience?",
+          "No. The program is designed for students aged 13–17 living in Kazakhstan, including beginners. Lessons are mainly in Russian; basic English comprehension is required."
+        ],
+        [
+          "How much work is there outside class?",
+          "Short practical activities reinforce each lesson, such as a brief speech, a sample rewrite, a budgeting exercise or project preparation. Much of the work begins during class."
+        ],
+        [
+          "What do I need to participate?",
+          "A device with a stable internet connection and a microphone. Online meeting instructions will be sent before the program."
+        ],
+        [
+          "Is the program free?",
+          "Yes. There is no tuition or application fee."
+        ],
+        [
+          "How do I enroll?",
+          "Complete the short English application. We will confirm eligibility, availability and the final schedule before enrollment. Students need parent or guardian permission."
+        ]
+      ]
     },
     "curriculum": {
       "title": "Curriculum",
@@ -320,19 +345,19 @@ export const translations = {
         "benefits": [
           [
             "Competition preparation",
-            "Gain techniques you can use in Model UN, public speaking competitions, presentations and interviews, including research, argumentation, delivery and responding to questions."
+            "Practice research, persuasive speaking and answering questions for Model UN, speaking competitions and interviews."
           ],
           [
             "A stronger portfolio",
-            "Create a community solution project and develop concrete experiences you can describe in future college, scholarship or program applications and your résumé."
+            "Create a community solution project you can include in a portfolio or application."
           ],
           [
             "Practical knowledge and feedback",
-            "Build confidence in diplomacy, finance and entrepreneurship, receive constructive feedback and meet motivated peers."
+            "Build practical skills in diplomacy, finance and entrepreneurship, with feedback and motivated peers."
           ],
           [
             "Completion certificate",
-            "Receive a Steppe Scholars certificate for attending at least six of eight sessions."
+            "Earn a Steppe Scholars certificate by attending at least six of eight sessions."
           ]
         ],
         "process": [
@@ -352,19 +377,19 @@ export const translations = {
         "benefits": [
           [
             "Real leadership experience",
-            "Lead workshops, guide discussions, mentor younger students and help manage a learning environment, not simply hold a title."
+            "Lead workshops, mentor younger students and guide group discussions."
           ],
           [
             "Training and teaching skills",
-            "Learn the curriculum directly from the founder, work with prepared materials and strengthen your facilitation, presentation and feedback skills."
+            "Receive founder-led training, prepared lesson materials and feedback on your teaching."
           ],
           [
             "A meaningful application experience",
-            "Build a substantial leadership and teaching experience, with specific contributions to discuss in college, scholarship and program applications or a résumé."
+            "Build concrete leadership and teaching experience for your résumé and future applications."
           ],
           [
             "Instructor certificate",
-            "Receive a Steppe Scholars instructor certificate after completing your responsibilities."
+            "Earn a Steppe Scholars instructor certificate after completing your responsibilities."
           ]
         ],
         "process": [
@@ -418,7 +443,9 @@ export const translations = {
       "about": "О Steppe Scholars",
       "close": "Закрыть меню",
       "assignment": "После занятия",
-      "feedbackSurvey": "Опрос о программе"
+      "feedbackSurvey": "Опрос о программе",
+      "applyStudent": "Заявка ученика",
+      "applyInstructor": "Заявка преподавателя"
     },
     "hero": {
       "eyebrow": "Молодёжная инициатива для Казахстана",
@@ -475,7 +502,7 @@ export const translations = {
             "Убедительная речь и подача",
             "Научимся исследовать тему, строить убедительные аргументы и отвечать на контраргументы. Сравним два выступления и разберём влияние интонации, темпа и языка тела, а также приёмы запоминания и импровизации.",
             "Разберём признаки эффективной речи, улучшим слабый аргумент и потренируемся выступать естественно.",
-            "Улучшить готовый образец речи: найти три недостатка, переписать текст (100–140 слов) и отметить три приёма подачи."
+            "Улучшить готовый образец короткой речи, применяя изученные приёмы аргументации и подачи."
           ]
         ]
       },
@@ -487,7 +514,7 @@ export const translations = {
             "Переговоры, дипломатия и решение проблем",
             "Освоим три практических навыка: переговоры, дипломатию и решение проблем. Узнаем, как разные интересы, компромиссы и продуманные вопросы влияют на решения в Модели ООН и других коллективных обсуждениях.",
             "В имитации городского совета команды распределят средства между общественными нуждами, составят резолюцию (совместное предложение), выберут представителей для её защиты, зададут вопросы и проголосуют за лучшее решение.",
-            "Записать выступление на 45–60 секунд о резолюции. К следующему обсуждению подготовить один относящийся к теме факт, потребность одной группы и возможное решение."
+            "Записать выступление на 45–60 секунд о резолюции и подготовить несколько заметок по теме следующего обсуждения."
           ],
           [
             "Прикладная дипломатия и реальные решения",
@@ -603,7 +630,30 @@ export const translations = {
       "showcase": "В паре определите общественную проблему и разработайте решение на основе доказательств. Формат выступления выбирает команда, время распределяется поровну. Объясните проблему, аудиторию, доказательства и решение; затем предложите три действия, ресурсы, риски и критерии успеха.",
       "certificate": "Ученики, посетившие минимум шесть из восьми занятий, получают сертификат Steppe Scholars. Преподаватели, выполнившие свои обязанности, получают сертификат преподавателя.",
       "period": "30 января – 21 февраля 2027 года",
-      "short": "Опыт соревнований и свободное владение английским не обязательны."
+      "short": "Опыт соревнований и свободное владение английским не обязательны.",
+      "faqTitle": "Часто задаваемые вопросы",
+      "faq": [
+        [
+          "Нужен ли предыдущий опыт?",
+          "Нет. Программа предназначена для школьников 13–17 лет из Казахстана, в том числе для начинающих. Занятия проходят преимущественно на русском языке; требуется базовое понимание английского."
+        ],
+        [
+          "Сколько работы вне занятий?",
+          "Короткие практические задания закрепляют материал: выступление, переработка образца речи, упражнение по бюджету или подготовка проекта. Значительная часть работы начинается на занятии."
+        ],
+        [
+          "Что нужно для участия?",
+          "Устройство со стабильным интернетом и микрофоном. Инструкции для подключения будут отправлены до начала программы."
+        ],
+        [
+          "Участие бесплатное?",
+          "Да. Плата за обучение или подачу заявки не взимается."
+        ],
+        [
+          "Как записаться?",
+          "Заполните короткую заявку на английском языке. До зачисления мы подтвердим соответствие требованиям, возможность посещения занятий и окончательное расписание. Необходимо согласие родителя или опекуна."
+        ]
+      ]
     },
     "curriculum": {
       "title": "Учебный план",
@@ -686,15 +736,15 @@ export const translations = {
         "benefits": [
           [
             "Подготовка к соревнованиям",
-            "Навыки для Модели ООН, конкурсов выступлений, презентаций и собеседований: исследование, аргументация, подача речи и ответы на вопросы."
+            "Отработайте исследование, убедительную речь и ответы на вопросы для Модели ООН, конкурсов и собеседований."
           ],
           [
             "Портфолио и будущие заявки",
-            "Создайте проект решения общественной проблемы и получите практический опыт, который сможете описать в заявках в университеты, на стипендии и программы или в резюме."
+            "Создайте проект решения общественной проблемы для портфолио или будущих заявок."
           ],
           [
             "Знания и обратная связь",
-            "Развивайте уверенность в дипломатии, финансах и предпринимательстве, получайте обратную связь и знакомьтесь с мотивированными сверстниками."
+            "Развивайте навыки дипломатии, финансов и предпринимательства, получайте обратную связь и знакомьтесь со сверстниками."
           ],
           [
             "Сертификат",
@@ -718,19 +768,19 @@ export const translations = {
         "benefits": [
           [
             "Реальный опыт лидерства",
-            "Ведите занятия, направляйте обсуждения, помогайте младшим ученикам и организуйте учебную среду, а не просто занимайте должность."
+            "Ведите занятия, помогайте младшим ученикам и направляйте групповые обсуждения."
           ],
           [
             "Подготовка и преподавательские навыки",
-            "Изучайте учебную программу с основателем, используйте готовые материалы и развивайте навыки проведения занятий, выступлений и обратной связи."
+            "Пройдите подготовку с основателем, получите готовые материалы и обратную связь по преподаванию."
           ],
           [
             "Значимый опыт для будущих заявок",
-            "Получите содержательный опыт лидерства и преподавания с конкретным вкладом для заявок в университеты, на стипендии и программы или для резюме."
+            "Получите конкретный опыт лидерства и преподавания для резюме и будущих заявок."
           ],
           [
             "Сертификат преподавателя",
-            "Получите сертификат Steppe Scholars после выполнения обязанностей."
+            "Получите сертификат преподавателя Steppe Scholars после выполнения обязанностей."
           ]
         ],
         "process": [
@@ -784,7 +834,9 @@ export const translations = {
       "about": "Steppe Scholars туралы",
       "close": "Мәзірді жабу",
       "assignment": "Сабақтан кейін",
-      "feedbackSurvey": "Кері байланыс сауалнамасы"
+      "feedbackSurvey": "Кері байланыс сауалнамасы",
+      "applyStudent": "Оқушы өтінімі",
+      "applyInstructor": "Оқытушы өтінімі"
     },
     "hero": {
       "eyebrow": "Қазақстанға арналған жастар бастамасы",
@@ -841,7 +893,7 @@ export const translations = {
             "Сенімді сөз сөйлеу және жеткізу",
             "Тақырыпты зерттеуді, сенімді дәлел құруды және қарсы уәжге жауап беруді үйренеміз. Екі сөз сөйлеу үлгісін салыстырып, дауыс екпіні, қарқын, дене тілі, жаттау және импровизация тәсілдерін қарастырамыз.",
             "Тиімді сөздің ерекшеліктерін талдап, әлсіз дәлелді жақсартамыз және табиғи сөйлеуді жаттықтырамыз.",
-            "Дайын сөз үлгісін жақсарту: үш кемшілігін анықтап, мәтінді қайта жазу (100–140 сөз) және сөйлеудің үш тәсілін белгілеу."
+            "Сабақта үйренген дәлелдеу және сөйлеу тәсілдерін қолданып, дайын қысқа сөз үлгісін жақсарту."
           ]
         ]
       },
@@ -853,7 +905,7 @@ export const translations = {
             "Келіссөз, дипломатия және мәселе шешу",
             "Үш практикалық дағдыны меңгереміз: келіссөз, дипломатия және мәселе шешу. БҰҰ моделі мен басқа топтық талқылауларда әртүрлі мүдделер, ымыра және ойластырылған сұрақтар шешімге қалай әсер ететінін қарастырамыз.",
             "Қалалық кеңес үлгісінде топтар қоғамдық қажеттіліктерге қаражат бөліп, қарар (ортақ ұсыныс) әзірлейді, оны қорғайтын өкілдерді таңдайды, сұрақ қойып, үздік шешімге дауыс береді.",
-            "Қарар туралы 45–60 секундтық сөзді бейнежазбаға түсіру. Келесі талқылауға тақырыпқа қатысты бір факт, бір топтың қажеттілігі және ықтимал шешім дайындау."
+            "Қарар туралы 45–60 секундтық сөзді бейнежазбаға түсіріп, келесі талқылау тақырыбы бойынша бірнеше жазба дайындау."
           ],
           [
             "Қолданбалы дипломатия және нақты шешімдер",
@@ -969,7 +1021,30 @@ export const translations = {
       "showcase": "Жұппен қоғамдық мәселені анықтап, дәлелге негізделген шешім әзірлеңіз. Таныстырылым форматын топ таңдайды, сөйлеу уақыты тең бөлінеді. Мәселені, аудиторияны, дәлел мен шешімді түсіндіріп, үш әрекет, ресурстар, тәуекел және табыс өлшемдерін ұсыныңыз.",
       "certificate": "Сегіз сабақтың кемінде алтауына қатысқан оқушылар Steppe Scholars сертификатын алады. Міндеттерін орындаған оқытушылар оқытушы сертификатын алады.",
       "period": "2027 жылғы 30 қаңтар – 21 ақпан",
-      "short": "Жарыс тәжірибесі мен ағылшын тілін еркін меңгеру міндетті емес."
+      "short": "Жарыс тәжірибесі мен ағылшын тілін еркін меңгеру міндетті емес.",
+      "faqTitle": "Жиі қойылатын сұрақтар",
+      "faq": [
+        [
+          "Алдын ала тәжірибе қажет пе?",
+          "Жоқ. Бағдарлама Қазақстанда тұратын 13–17 жастағы оқушыларға, соның ішінде жаңадан бастаушыларға арналған. Сабақтар негізінен орыс тілінде өтеді; ағылшын тілін базалық деңгейде түсіну қажет."
+        ],
+        [
+          "Сабақтан тыс тапсырмалар қандай?",
+          "Қысқа практикалық тапсырмалар сабақтың мазмұнын бекітеді: қысқа сөз, сөз үлгісін жетілдіру, бюджет жаттығуы немесе жоба дайындау. Жұмыстың көп бөлігі сабақта басталады."
+        ],
+        [
+          "Қатысу үшін не қажет?",
+          "Тұрақты интернеті мен микрофоны бар құрылғы қажет. Қосылу нұсқаулары бағдарлама басталғанға дейін жіберіледі."
+        ],
+        [
+          "Қатысу тегін бе?",
+          "Иә. Оқу немесе өтінім беру ақысы жоқ."
+        ],
+        [
+          "Қалай тіркелуге болады?",
+          "Ағылшын тіліндегі қысқа өтінімді толтырыңыз. Қабылдау алдында талаптарға сәйкестік, сабаққа қатысу мүмкіндігі және нақты кесте расталады. Ата-ананың немесе қамқоршының келісімі қажет."
+        ]
+      ]
     },
     "curriculum": {
       "title": "Оқу жоспары",
@@ -1052,19 +1127,19 @@ export const translations = {
         "benefits": [
           [
             "Жарыстарға дайындық",
-            "БҰҰ моделі, сөйлеу жарыстары, таныстырылымдар және сұхбаттар үшін зерттеу, дәлелдеу, сөйлеу және сұрақтарға жауап беру дағдыларын меңгеріңіз."
+            "БҰҰ моделі, сөйлеу жарыстары мен сұхбаттарға қажет зерттеу, сендіру және сұраққа жауап беру дағдыларын жаттықтырыңыз."
           ],
           [
             "Портфолио және болашақ өтінімдер",
-            "Қоғамдық мәселені шешу жобасын жасаңыз және университеттерге, шәкіртақыларға, бағдарламаларға өтінімдерде немесе түйіндемеде сипаттай алатын тәжірибе алыңыз."
+            "Портфолиоға немесе болашақ өтінімге енгізуге болатын қоғамдық мәселе шешімінің жобасын жасаңыз."
           ],
           [
             "Білім және кері байланыс",
-            "Дипломатия, қаржы және кәсіпкерлік бойынша сенімділікті дамытып, кері байланыс алыңыз және мақсаттас құрдастармен танысыңыз."
+            "Дипломатия, қаржы және кәсіпкерлік дағдыларын дамытып, кері байланыс алыңыз және құрдастармен танысыңыз."
           ],
           [
             "Сертификат",
-            "Сегіз сабақтың кемінде алтауына қатысқаны үшін Steppe Scholars сертификатын алыңыз."
+            "Сегіз сабақтың кемінде алтауына қатыссаңыз, Steppe Scholars сертификатын алыңыз."
           ]
         ],
         "process": [
@@ -1084,19 +1159,19 @@ export const translations = {
         "benefits": [
           [
             "Нақты көшбасшылық тәжірибесі",
-            "Сабақ өткізіңіз, пікірталастарды басқарыңыз, кіші оқушыларға тәлімгер болып, оқу ортасын ұйымдастырыңыз."
+            "Сабақ өткізіп, кіші оқушыларға тәлімгер болыңыз және топтық талқылауды жүргізіңіз."
           ],
           [
             "Оқыту дағдылары және даярлық",
-            "Негізін қалаушымен бағдарламаны үйреніңіз, дайын сабақ материалдарын пайдаланыңыз және оқыту, таныстыру, кері байланыс дағдыларын дамытыңыз."
+            "Негізін қалаушымен даярлықтан өтіп, дайын материалдар мен оқыту бойынша кері байланыс алыңыз."
           ],
           [
             "Болашақ өтінімдерге маңызды тәжірибе",
-            "Университеттерге, шәкіртақыларға және бағдарламаларға өтінімдерде немесе түйіндемеде көрсетуге болатын нақты көшбасшылық және оқыту үлесін қалыптастырыңыз."
+            "Түйіндеме және болашақ өтінімдер үшін көшбасшылық пен оқытудың нақты тәжірибесін жинаңыз."
           ],
           [
             "Оқытушы сертификаты",
-            "Міндеттерді орындағаннан кейін Steppe Scholars оқытушы сертификатын алыңыз."
+            "Міндеттерді орындаған соң Steppe Scholars оқытушы сертификатын алыңыз."
           ]
         ],
         "process": [
