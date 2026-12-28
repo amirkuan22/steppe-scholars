@@ -5,7 +5,7 @@ import founderPhoto from './assets/amir-founder.png';
 import './styles.css';
 
 function usePage() {
-  const current = () => location.hash.replace('#/', '') || 'home';
+  const current = () => location.hash.replace('#/', '').split('/')[0] || 'home';
   const [page,setPage] = useState(current);
   useEffect(() => { const update = () => { setPage(current()); window.scrollTo(0,0); }; window.addEventListener('hashchange',update); return () => window.removeEventListener('hashchange',update); },[]);
   return navigation.includes(page) ? page : 'home';
@@ -24,11 +24,13 @@ function Header({page,lang,setLang,t}) {
   useEffect(()=>setOpen(false),[page]);
   return <header className="header">
     <div className="container navbar"><Logo/>
-      <button className="menu-button" type="button" onClick={()=>setOpen(!open)} aria-expanded={open} aria-controls="nav-panel" aria-label={open?t.ui.close:t.ui.menu}><span/><span/></button>
       <nav id="nav-panel" className={'nav-panel '+(open?'is-open':'')} aria-label="Main navigation">
         <div className="nav-links">{navigation.map((id,i)=><a key={id} href={'#/'+id} aria-current={page===id?'page':undefined} className={page===id?'current':''} onClick={()=>setOpen(false)}>{t.nav[i]}</a>)}</div>
-        <div className="languages" aria-label="Language">{[['en','EN','English'],['ru','RU','Русский'],['kk','KZ','Қазақша']].map(([code,label,name])=><button type="button" title={name} aria-label={name} aria-pressed={lang===code} className={lang===code?'active':''} key={code} onClick={()=>setLang(code)}>{label}</button>)}</div>
       </nav>
+      <div className="header-controls">
+        <div className="languages" aria-label="Language">{[['en','EN','English'],['kk','KZ','Қазақша'],['ru','RU','Русский']].map(([code,label,name])=><button type="button" title={name} aria-label={name} aria-pressed={lang===code} className={lang===code?'active':''} key={code} onClick={()=>{setLang(code);setOpen(false)}}>{label}</button>)}</div>
+        <button className="menu-button" type="button" onClick={()=>setOpen(!open)} aria-expanded={open} aria-controls="nav-panel" aria-label={open?t.ui.close:t.ui.menu}><span/><span/></button>
+      </div>
     </div>
   </header>;
 }
@@ -45,7 +47,9 @@ function Home({t}) {
           <h1>{t.hero.title}</h1>
           <p className="lead">{t.hero.lead}</p>
           <p className="language-note">{t.hero.proof}</p>
-          <div className="actions"><Button>{t.ui.join}</Button><TextLink to="#/program">{t.ui.program}</TextLink></div>
+          <p className="cohort-note"><strong>{t.ui.tentative}:</strong> {t.program.period}</p>
+          <div className="actions hero-actions"><Button to="#/join/student">{t.ui.applyStudent}</Button><Button to="#/join/instructor" variant="outline">{t.ui.applyInstructor}</Button></div>
+          <div className="hero-details"><TextLink to="#/program">{t.ui.program}</TextLink></div>
         </div>
         <figure className="hero-visual">
           <div className="photo-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/DC-SCIMUN.jpg/1280px-DC-SCIMUN.jpg" alt={t.ui.photo} fetchPriority="high"/></div>
@@ -89,6 +93,10 @@ function Program({t}) {
         <article><h2>{p.showcaseTitle}</h2><p>{p.showcase}</p></article>
         <article><h2>{t.ui.certificate}</h2><p>{p.certificate}</p></article>
       </section>
+      <section className="program-faq">
+        <h2>{p.faqTitle}</h2>
+        <div className="faq-list">{p.faq.map(([question,answer])=><details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</div>
+      </section>
     </div>
   </>;
 }
@@ -131,18 +139,19 @@ function About({t}) {
 function ApplyCard({entry,url,t,kind}) {
   const destination=url||('mailto:'+siteConfig.email+'?subject='+encodeURIComponent(entry.subject));
   return <article id={'apply-'+kind} className={'apply-card '+kind}>
-    <div className="apply-card-head"><h2>{entry.title}</h2><p>{entry.subtitle}</p><Button to={destination} variant={kind==='instructor'?'light':'primary'} external={Boolean(url)}>{url?t.ui.apply:t.ui.interest}</Button></div>
+    <div className="apply-card-head"><h2>{entry.title}</h2><p>{entry.subtitle}</p><Button to={destination} variant={kind==='instructor'?'light':'primary'} external={Boolean(url)}>{url?(kind==='student'?t.ui.applyStudent:t.ui.applyInstructor):t.ui.interest}</Button></div>
     <div className="apply-card-body">
       <section><h3>{t.ui.eligibility}</h3><ul className="requirements">{entry.who.map(item=><li key={item}>{item}</li>)}</ul></section>
       <section><h3>{t.ui.benefits}</h3><div className="benefits">{entry.benefits.map(([title,text])=><div key={title}><h4>{title}</h4><p>{text}</p></div>)}</div></section>
       <section className="apply-process"><h3>{t.ui.process}</h3><ol>{entry.process.map(item=><li key={item}>{item}</li>)}</ol></section>
-      <Button to={destination} external={Boolean(url)}>{url?t.ui.apply:t.ui.interest}</Button>
+      <Button to={destination} external={Boolean(url)}>{url?(kind==='student'?t.ui.applyStudent:t.ui.applyInstructor):t.ui.interest}</Button>
     </div>
   </article>;
 }
 
 function Join({t}) {
   const j=t.join;
+  useEffect(()=>{const role=location.hash.split("/")[2];if(role==="student"||role==="instructor"){const frame=requestAnimationFrame(()=>document.getElementById("apply-"+role)?.scrollIntoView({block:"start"}));return ()=>cancelAnimationFrame(frame);}},[]);
   return <>
     <PageHeading title={j.title} text={j.intro} tone="join"/>
     <div className="container join-content">
