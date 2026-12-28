@@ -258,7 +258,7 @@ export const translations = {
       "credentials": [
         [
           "Public Speaking — Model UN Competitive Delegate & Mentor",
-          "In my third year of competitive Model UN as a member of Langley High School's team, ranked No. 1 in the United States by All-American Model UN. I have competed at national and international conferences, earning Outstanding Delegate at Princeton PMUNC, Honorable Mention at UPenn ILMUNC XLII, and individual honors at BosMUN (Boston University) and WMHSMUN (William & Mary). I have mentored younger delegates who went on to earn awards and contributed 80 service hours judging conferences and giving feedback."
+          "I am in my third year of competitive Model UN with Langley High School's team, ranked No. 1 in the United States by All-American Model UN. I have competed at national and international conferences, earning Outstanding Delegate at Princeton PMUNC, Honorable Mention at UPenn ILMUNC XLII, and individual honors at BosMUN (Boston University) and WMHSMUN (William & Mary). I have mentored younger delegates who went on to earn awards and contributed 80 service hours judging conferences and giving feedback."
         ],
         [
           "Diplomacy — Embassy of Kazakhstan Youth Leadership",
