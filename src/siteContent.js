@@ -41,8 +41,8 @@ export const translations = {
       "format": "Program at a glance",
       "certificate": "Completion certificate",
       "tentative": "Planned first cohort",
-      "photo": "Assy Plateau, Almaty Region",
-      "photoCredit": "Photo: Islam Mirsaitov · Wikimedia Commons · CC BY-SA 4.0",
+      "photo": "Delegates voting at the Southern China International Model United Nations conference (SCIMUN, 2018).",
+      "photoCredit": "Scimun / Wikimedia Commons · CC BY-SA 4.0",
       "course": "All eight sessions",
       "applicationNote": "Apply using the student or instructor form below.",
       "status": "First cohort in development",
@@ -50,7 +50,8 @@ export const translations = {
       "team": "Help shape the founding team",
       "notAccredited": "Certificates are issued by Steppe Scholars.",
       "about": "About Steppe Scholars",
-      "close": "Close navigation"
+      "close": "Close navigation",
+      "assignment": "Assignment"
     },
     "hero": {
       "eyebrow": "A youth-led initiative for Kazakhstan",
@@ -98,14 +99,16 @@ export const translations = {
         "summary": "Prepare strong arguments, speak with confidence and learn how judges evaluate presentation and delivery.",
         "sessions": [
           [
-            "Introductions & confidence",
-            "Meet the group, understand the program’s value and start with short, low-pressure introductions. Learn confidence strategies and how to approach a new audience.",
-            "A short introductory speech and constructive feedback."
+            "Welcome, confidence & speech preparation",
+            "Meet the group, understand the program, and explore why communication matters in school, competitions and interviews. Learn strategies for overcoming nerves, finding a topic, and building a speech with a hook, claim, evidence and conclusion.",
+            "Give a brief introduction, practice a short argument, and receive feedback in a supportive setting.",
+            "Prepare a 30–45-second speech on a chosen or assigned topic. Include a fact or example; bullet notes are permitted at this stage."
           ],
           [
-            "Speech preparation & delivery",
-            "Analyze two contrasting speech videos. Learn topic selection, research, hooks, claims, evidence and conclusions; practice memorization, improvisation, vocal inflection, cadence and body language.",
-            "Prepare and deliver a short persuasive speech, then refine it using feedback."
+            "Persuasive speaking & delivery",
+            "Compare two speech videos to identify what works and what doesn't. Learn research, persuasive structure, counterarguments, memorization versus improvisation, vocal emphasis, cadence and body language.",
+            "Improve a weak argument and rehearse delivering it naturally, moving away from dependence on notes.",
+            "Speech makeover: identify three weaknesses in a sample speech and explain their effects. Rewrite it in 100–140 words with evidence, a counterargument and a call to action; mark three delivery cues."
           ]
         ]
       },
@@ -114,14 +117,16 @@ export const translations = {
         "summary": "Learn to build consensus, ask incisive questions and defend ideas in a Model UN-style setting.",
         "sessions": [
           [
-            "Negotiation & diplomacy",
-            "Learn to distinguish positions from interests, negotiate tradeoffs and build a resolution as a team. Understand why sponsors and thoughtful questions demonstrate leadership to judges.",
-            "Draft a resolution, select sponsors, present and answer questions, then vote. Everyone submits a question; volunteers may be selected to ask theirs aloud."
+            "Negotiation, diplomacy & problem-solving",
+            "Learn how to identify competing interests, negotiate tradeoffs and build shared solutions. In a simulated city council, teams must allocate 100 funding units across study space, sports, books and accessibility, with at least 20 for accessibility.",
+            "Each team writes a resolution (a formal proposal with actions and a budget) and chooses up to two sponsors who have earned teammates' trust to present and defend it. Every student submits a question about another proposal's weaknesses or feasibility; volunteers may ask theirs live. The class votes for the strongest solution.",
+            "Both tasks: record a 45–60-second speech for or against a proposed resolution, with evidence and an improvement; bring one reliable fact, an affected group's need and a possible solution for Session 4's digital education topic."
           ],
           [
-            "Resolution review & problem solving",
-            "Review the winning resolution and why it was effective. Discuss what went well, what could improve and how evidence, compromise and constructive criticism shape stronger proposals.",
-            "Apply the process to another real-world problem and reflect on your contribution and compromises."
+            "Applied diplomacy & real-world solutions",
+            "Review the resolution vote: why the winning proposal earned support, which questions revealed gaps, how negotiation and delivery influenced the outcome, and what could improve. Review speech assignments with constructive feedback.",
+            "Represent students, schools or other stakeholders in a forum on expanding digital education access in underserved communities. Use the research from homework to negotiate a shared three-action proposal and explain one tradeoff.",
+            "Write a short individual reflection on one contribution, one compromise and one improvement you would make."
           ]
         ]
       },
@@ -130,14 +135,16 @@ export const translations = {
         "summary": "Make informed financial decisions and learn how to develop and communicate a viable business idea.",
         "sessions": [
           [
-            "Financial literacy",
-            "Explore savings, budgeting, risk, opportunity cost and financial decision-making. Work through a hypothetical situation rather than making real investments.",
-            "Allocate a hypothetical budget, explain your decisions and account for tradeoffs."
+            "Personal finance & budgeting",
+            "Learn budgeting, needs versus wants, emergency savings, opportunity cost and basic risk. Work with fictional KZT amounts rather than real money or personal financial information.",
+            "Build a realistic hypothetical budget, adapt it to an unexpected expense, and explain the reasoning behind tradeoffs.",
+            "100,000 KZT challenge: reserve 20,000 KZT for essentials, allocate the rest toward needs, wants, savings and a goal, then revise after a 15,000 KZT unexpected expense. Submit both budgets and a 100–150-word explanation."
           ],
           [
-            "Entrepreneurship & pitching",
-            "Develop a business idea, identify a target audience, articulate value, and prepare a one- to two-minute pitch.",
-            "Present your pitch and vote on whether you would hypothetically invest in other ideas, explaining every decision."
+            "Entrepreneurship & business decisions",
+            "Learn to identify a customer need, define a value proposition, calculate revenue, costs, profit and break-even, and evaluate risk.",
+            "Teams design a product, service or nonprofit idea and give a 1–2-minute pitch. Each student votes whether they would hypothetically invest in every other team's idea and must justify each decision. No real money is involved.",
+            "Submit the business or project plan with a realistic hypothetical budget and one way to reduce risk."
           ]
         ]
       },
@@ -146,14 +153,16 @@ export const translations = {
         "summary": "Work with a partner to research a community issue and pitch a substantive, evidence-based solution.",
         "sessions": [
           [
-            "Leadership & community solutions",
-            "Identify a problem, research your audience and evidence, develop a realistic solution and define three concrete actions, resources, risks and success measures.",
-            "Create and rehearse a paired final project, sharing the responsibilities and speaking time."
+            "Leadership & community problem-solving",
+            "Learn to define a real community problem, identify an audience, find evidence and design a solution with three actions, required resources, risks and measures of success.",
+            "Work in pairs to develop a one-page proposal and rehearse a two-minute pitch. Partners choose how to divide the presentation, with approximately equal speaking time.",
+            "Finalize the one-page project plan and practice the presentation with your partner."
           ],
           [
             "Final showcase",
-            "Present the project, explain the evidence and solution, and respond to questions. Both partners contribute an equal share to the presentation.",
-            "Receive rubric-based feedback and complete a final reflection on your development."
+            "Bring together communication, research, teamwork, financial reasoning and leadership by explaining and defending your proposed community solution.",
+            "Present the problem, audience, evidence, solution, three actions, resources, risks and success measures. Both partners speak approximately equally, receive feedback and respond to questions.",
+            "Complete a short final reflection. No additional homework."
           ]
         ]
       }
@@ -242,26 +251,34 @@ export const translations = {
       "founderRole": "Founder & Director",
       "storyTitle": "Meet the founder",
       "bio": [
-        "I moved from Kazakhstan to the United States at a young age and have stayed connected to my community. Through Model UN and mentoring younger delegates, I learned how much confidence, communication and preparation can change a student's experience. My interests in finance and international affairs helped me shape Steppe Scholars into a program where students can practice these skills regardless of the opportunities available at their own schools."
+        "I’m Amir Kuanyshev, a Kazakh-American student with a passion for public speaking, international affairs and finance. I moved from Kazakhstan to the United States at a young age and have maintained a strong connection to Kazakhstan. Through competitive Model UN and mentoring younger delegates, I’ve seen how confidence and practical skills can transform a student’s opportunities. I created Steppe Scholars to make those opportunities more accessible to students in Kazakhstan."
       ],
       "credentialsTitle": "Qualifications & experience",
       "credentialsIntro": "The program’s curriculum draws on direct experience in public speaking, diplomacy, mentoring and finance.",
       "credentials": [
         [
-          "Public speaking & Model UN",
-          "Outstanding Delegate at Princeton’s PMUNC; individual distinction at UPenn’s ILMUNC; awards at William & Mary and Boston University conferences. Experience mentoring new delegates and serving as a committee chair."
+          "Public Speaking — Model UN Competitive Delegate & Mentor",
+          "In my third year of competitive Model UN as a member of Langley High School's team, ranked No. 1 in the United States by All-American Model UN. I have competed at national and international conferences, earning Outstanding Delegate at Princeton PMUNC, Honorable Mention at UPenn ILMUNC XLII, and individual honors at BosMUN (Boston University) and WMHSMUN (William & Mary). I have mentored younger delegates who went on to earn awards and contributed 80 service hours judging conferences and giving feedback."
         ],
         [
-          "Diplomacy & cultural connection",
-          "Received a Certificate of Appreciation from the Ambassador of Kazakhstan in Washington, D.C., following youth involvement and support for embassy activities."
+          "Diplomacy — Embassy of Kazakhstan Youth Leadership",
+          "Led young participants in representing Kazakhstan during an embassy cultural event, supported event coordination and helped strengthen Kazakh-American relations. Received a formal Certificate of Appreciation from Ambassador Yerzhan Ashikbayev in recognition of these contributions."
         ],
         [
-          "Finance & entrepreneurship",
-          "Internship experience at ForteBank, including exposure to investment and wealth-management work. Young Investors Society experience researching companies and developing stock pitches."
+          "Finance — ForteBank Intern & Young Investors Society",
+          "Completed a summer finance internship at ForteBank in Kazakhstan, shadowing wealth-management advisors, reviewing client financial spreadsheets, observing portfolio reviews and researching market trends. As an experienced Young Investors Society member, I help peers develop investment analyses and stock pitches."
         ],
         [
-          "Language & communication",
-          "First place in the ACTR Russian Olympiad in Virginia. Cross-cultural experience in Kazakhstan and the United States informs the program’s accessible approach to communication."
+          "Entrepreneurship — Financial Management & Business Development",
+          "Managed finances and social media for a student-run photography business, evaluated equipment return on investment, and introduced bundled service packages. These experiences inform the practical business and budgeting workshops."
+        ],
+        [
+          "Leadership — Elected Executive Board & Fairfax County Youth Leadership Program",
+          "Elected to the Langley Executive Board, where I help organize schoolwide initiatives and manage event expenses. Selected for the 2027 Fairfax County Youth Leadership Program, including professional development and an upcoming county government internship."
+        ],
+        [
+          "Language — ACTR Russian Olympiad Gold Medalist",
+          "Awarded first place at the ACTR Russian Olympiad in Virginia. My experience communicating across Russian- and English-speaking environments shapes the program's bilingual approach."
         ]
       ],
       "teamTitle": "Directors & instructors",
@@ -329,7 +346,7 @@ export const translations = {
         "who": [
           "Motivated high school or university students interested in mentoring others",
           "Strong communication, reliability and the ability to teach primarily in Russian; basic English required",
-          "Available for two 2-hour training sessions before the program, and ready to lead workshops or small groups"
+          "Available for one 2-hour founder-led training session before the program, and ready to lead workshops or small groups"
         ],
         "benefits": [
           [
@@ -389,8 +406,8 @@ export const translations = {
       "format": "Основная информация",
       "certificate": "Сертификат",
       "tentative": "Первый поток (план)",
-      "photo": "Плато Ассы, Алматинская область",
-      "photoCredit": "Фото: Ислам Мирсаитов · Wikimedia Commons · CC BY-SA 4.0",
+      "photo": "Голосование делегатов на международной конференции Модели ООН SCIMUN, 2018 год.",
+      "photoCredit": "Scimun / Wikimedia Commons · CC BY-SA 4.0",
       "course": "Все восемь занятий",
       "applicationNote": "Подайте заявку ученика или преподавателя ниже.",
       "status": "Мы готовим первый поток",
@@ -398,7 +415,8 @@ export const translations = {
       "team": "Присоединитесь к команде",
       "notAccredited": "Сертификаты выдаёт Steppe Scholars.",
       "about": "О Steppe Scholars",
-      "close": "Закрыть меню"
+      "close": "Закрыть меню",
+      "assignment": "Домашнее задание"
     },
     "hero": {
       "eyebrow": "Молодёжная инициатива для Казахстана",
@@ -446,14 +464,16 @@ export const translations = {
         "summary": "Готовьте убедительные аргументы, выступайте уверенно и понимайте, как оценивают выступления.",
         "sessions": [
           [
-            "Знакомство и уверенность",
-            "Познакомьтесь с группой и программой, обсудите её ценность и начните с коротких выступлений без лишнего давления. Изучите способы справляться с волнением.",
-            "Короткое выступление-знакомство и конструктивная обратная связь."
+            "Знакомство, уверенность и подготовка речи",
+            "Познакомимся, обсудим программу и значение коммуникации в школе, на соревнованиях и собеседованиях. Изучим способы справляться с волнением, выбирать тему и строить речь: вступление, тезис, доказательства и заключение.",
+            "Короткое знакомство, практическое выступление и конструктивная обратная связь в комфортной обстановке.",
+            "Подготовить речь на 30–45 секунд на выбранную или заданную тему с фактом или примером. На этом этапе можно использовать краткие заметки."
           ],
           [
-            "Подготовка и подача речи",
-            "Сравните два видеопримера выступлений. Изучите выбор темы, исследование, вступление, тезис, доказательства и вывод, запоминание и импровизацию, интонацию, темп и язык тела.",
-            "Подготовьте короткую убедительную речь, выступите и улучшите её по обратной связи."
+            "Убедительная речь и подача",
+            "Сравним два видео выступлений, чтобы выявить сильные и слабые стороны. Изучим исследование темы, структуру аргумента, контраргументы, запоминание, импровизацию, интонацию, темп и язык тела.",
+            "Улучшим слабый аргумент и потренируемся выступать естественно, постепенно отказываясь от опоры на заметки.",
+            "Разобрать три недостатка образца речи и объяснить их влияние. Переписать речь в 100–140 слов с доказательством, контраргументом и призывом к действию; отметить три приёма подачи."
           ]
         ]
       },
@@ -462,14 +482,16 @@ export const translations = {
         "summary": "Учитесь находить согласие, задавать точные вопросы и защищать идеи в формате Модели ООН.",
         "sessions": [
           [
-            "Переговоры и дипломатия",
-            "Различайте позиции и интересы сторон, обсуждайте компромиссы и создавайте командную резолюцию. Узнайте, почему авторство и продуманные вопросы демонстрируют лидерство.",
-            "Составьте резолюцию, выберите авторов для представления, ответьте на вопросы и проголосуйте. Каждый подаёт вопрос; некоторые добровольцы смогут задать его вслух."
+            "Переговоры, дипломатия и решение проблем",
+            "Научимся выявлять интересы сторон, искать компромиссы и общие решения. В имитации городского совета команды распределяют 100 условных единиц между учебными помещениями, спортом, книгами и доступностью, выделив на доступность не менее 20.",
+            "Каждая команда пишет резолюцию (официальное предложение с действиями и бюджетом) и выбирает до двух спонсоров — участников, которым доверяет представить и защитить идею. Все подают вопрос о слабых сторонах или реализуемости другого предложения; желающие задают вопросы вслух. Класс голосует за наиболее обоснованное решение.",
+            "Оба задания: записать речь на 45–60 секунд за или против предложенной резолюции с доказательством и улучшением; принести достоверный факт, потребность одной группы и возможное решение по теме цифрового образования к занятию 4."
           ],
           [
-            "Разбор резолюций и решение проблем",
-            "Разберите принятую резолюцию и причины её успеха. Обсудите, что получилось, что можно улучшить и как доказательства, компромиссы и критика укрепляют решения.",
-            "Примените процесс к другой реальной проблеме и оцените личный вклад и компромиссы."
+            "Прикладная дипломатия и реальные решения",
+            "Разберём результаты голосования: почему победило предложение, какие вопросы выявили пробелы, как повлияли переговоры и подача, что можно улучшить. Обсудим домашние выступления и дадим обратную связь.",
+            "Представляя интересы учеников, школ и других участников, обсудим доступ к цифровому образованию в отдалённых сообществах. Используем домашнее исследование, согласуем план из трёх действий и объясним один компромисс.",
+            "Написать короткую личную рефлексию: один свой вклад, один компромисс и одно возможное улучшение."
           ]
         ]
       },
@@ -478,14 +500,16 @@ export const translations = {
         "summary": "Принимайте обоснованные финансовые решения и учитесь развивать и представлять бизнес-идеи.",
         "sessions": [
           [
-            "Финансовая грамотность",
-            "Изучите сбережения, бюджетирование, риск, альтернативную стоимость и принятие финансовых решений на условном примере, без реальных инвестиций.",
-            "Распределите условный бюджет, объясните решения и учтите компромиссы."
+            "Личные финансы и бюджет",
+            "Изучим бюджетирование, потребности и желания, резервные сбережения, альтернативную стоимость и основные риски на вымышленных суммах в тенге, без реальных денег и личной финансовой информации.",
+            "Составим условный бюджет, скорректируем его после непредвиденных расходов и объясним выбор.",
+            "Задача на 100 000 ₸: выделить 20 000 ₸ на обязательные расходы, распределить остаток между потребностями, желаниями, сбережениями и целью; пересмотреть бюджет при расходе 15 000 ₸. Сдать оба бюджета и объяснение на 100–150 слов."
           ],
           [
-            "Предпринимательство и презентации",
-            "Разработайте бизнес-идею, определите аудиторию, объясните её ценность и подготовьте презентацию на одну-две минуты.",
-            "Представьте идею и проголосуйте, условно инвестировали бы вы в другие проекты. Обоснуйте каждый выбор."
+            "Предпринимательство и бизнес-решения",
+            "Изучим потребности клиентов, ценностное предложение, выручку, расходы, прибыль, точку безубыточности и риски.",
+            "Команды разработают продукт, услугу или некоммерческую идею и представят её за 1–2 минуты. Каждый ученик голосует, вложил бы он условные средства в каждую другую идею, и обосновывает каждый ответ. Реальных денег нет.",
+            "Сдать план бизнеса или проекта с реалистичным условным бюджетом и одним способом снизить риск."
           ]
         ]
       },
@@ -494,14 +518,16 @@ export const translations = {
         "summary": "В паре исследуйте общественную проблему и представьте содержательное решение, основанное на доказательствах.",
         "sessions": [
           [
-            "Лидерство и общественные решения",
-            "Определите проблему, аудиторию и доказательства, разработайте реалистичное решение и три конкретных действия. Учтите ресурсы, риски и критерии успеха.",
-            "Создайте и отрепетируйте итоговый проект в паре, разделив работу и время выступления."
+            "Лидерство и общественные проекты",
+            "Научимся определять общественную проблему, аудиторию, собирать доказательства и разрабатывать решение с тремя действиями, ресурсами, рисками и критериями успеха.",
+            "В парах подготовим одностраничное предложение и отрепетируем двухминутное выступление. Партнёры самостоятельно делят время примерно поровну.",
+            "Завершить одностраничный план проекта и отрепетировать выступление с партнёром."
           ],
           [
             "Итоговая презентация",
-            "Представьте проект, объясните аргументы и решение, ответьте на вопросы. Оба участника выступают примерно поровну.",
-            "Получите обратную связь по критериям и оцените свой прогресс."
+            "Объединим коммуникацию, исследование, командную работу, финансовое мышление и лидерство, представив и защитив решение общественной проблемы.",
+            "Представить проблему, аудиторию, доказательства, решение, три действия, ресурсы, риски и критерии успеха. Оба партнёра выступают примерно поровну, получают обратную связь и отвечают на вопросы.",
+            "Завершить короткую итоговую рефлексию. Дополнительного домашнего задания нет."
           ]
         ]
       }
@@ -590,26 +616,34 @@ export const translations = {
       "founderRole": "Основатель и директор",
       "storyTitle": "Об основателе",
       "bio": [
-        "Я вырос в Казахстане и в раннем возрасте переехал в США. Благодаря Модели ООН и наставничеству младших делегатов я понял, как уверенность, коммуникация и подготовка помогают ученикам развиваться. Мой интерес к финансам и международным отношениям помог создать Steppe Scholars — программу, где школьники могут практиковать эти навыки независимо от возможностей своей школы."
+        "Меня зовут Амир Куанышев, я казахско-американский школьник, увлечённый публичными выступлениями, международными отношениями и финансами. Я переехал из Казахстана в США в раннем возрасте и сохраняю тесную связь с Казахстаном. Участие в Модели ООН и наставничество младших делегатов показали мне, как уверенность и практические навыки расширяют возможности школьников. Я создал Steppe Scholars, чтобы сделать эти возможности доступнее для учеников Казахстана."
       ],
       "credentialsTitle": "Опыт и достижения",
       "credentialsIntro": "Учебная программа опирается на практический опыт выступлений, дипломатии, наставничества и финансов.",
       "credentials": [
         [
-          "Публичные выступления и Модель ООН",
-          "Награда Outstanding Delegate на Princeton PMUNC; индивидуальная награда на UPenn ILMUNC; награды конференций William & Mary и Boston University. Опыт наставничества новых делегатов и председательства в комитете."
+          "Публичные выступления — делегат и наставник Модели ООН",
+          "Третий год участвую в соревнованиях Модели ООН в составе команды Langley High School, занявшей первое место в США по рейтингу All-American Model UN. Участвовал в национальных и международных конференциях: Outstanding Delegate на Princeton PMUNC, Honorable Mention на UPenn ILMUNC XLII, индивидуальные награды BosMUN и WMHSMUN. Помогал младшим делегатам, которые впоследствии получили награды, и посвятил 80 часов судейству и обратной связи."
         ],
         [
-          "Дипломатия и культурная связь",
-          "Получил благодарственный сертификат от Посла Казахстана в Вашингтоне за участие в молодёжной деятельности и помощь в мероприятиях посольства."
+          "Дипломатия — молодёжное лидерство при Посольстве Казахстана",
+          "Возглавлял группу молодых участников, представлявших Казахстан на культурном мероприятии посольства, помогал с организацией и укреплением казахстанско-американских отношений. Получил благодарственный сертификат от Посла Ержана Ашикбаева за этот вклад."
         ],
         [
-          "Финансы и предпринимательство",
-          "Стажировка в ForteBank, знакомство с инвестициями и управлением капиталом. В Young Investors Society анализировал компании и готовил инвестиционные презентации."
+          "Финансы — стажировка в ForteBank и Young Investors Society",
+          "Прошёл летнюю финансовую стажировку в ForteBank в Казахстане: знакомился с работой консультантов по управлению капиталом, анализировал финансовые таблицы, наблюдал за обсуждением портфелей и исследовал рыночные тенденции. Помогаю участникам Young Investors Society с инвестиционным анализом и презентациями акций."
         ],
         [
-          "Язык и коммуникация",
-          "Первое место на олимпиаде ACTR по русскому языку в штате Вирджиния. Межкультурный опыт в Казахстане и США помогает создать доступную программу."
+          "Предпринимательство — управление финансами и развитие бизнеса",
+          "Управлял финансами и продвижением ученического фотобизнеса, оценивал окупаемость оборудования и разработал пакетные услуги. Этот опыт лежит в основе практических занятий по бизнесу и бюджету."
+        ],
+        [
+          "Лидерство — исполнительный совет школы и Fairfax County Youth Leadership Program",
+          "Избран в исполнительный совет Langley, участвую в организации общешкольных инициатив и работе с расходами. Отобран в Fairfax County Youth Leadership Program на 2027 год, включая предстоящую стажировку в органах управления округа."
+        ],
+        [
+          "Язык — золотая медаль олимпиады ACTR",
+          "Первое место на олимпиаде ACTR по русскому языку в штате Вирджиния. Опыт общения на русском и английском определяет двуязычный подход нашей программы."
         ]
       ],
       "teamTitle": "Директора и преподаватели",
@@ -677,7 +711,7 @@ export const translations = {
         "who": [
           "Мотивированные старшеклассники или студенты, заинтересованные в наставничестве",
           "Коммуникабельность, ответственность и умение преподавать преимущественно на русском; базовый английский",
-          "Готовность пройти два двухчасовых занятия по подготовке до начала программы и вести занятия или малые группы"
+          "Готовность пройти одно двухчасовое занятие по подготовке с основателем до начала программы и вести занятия или малые группы"
         ],
         "benefits": [
           [
@@ -737,8 +771,8 @@ export const translations = {
       "format": "Негізгі ақпарат",
       "certificate": "Сертификат",
       "tentative": "Алғашқы топ (жоспар)",
-      "photo": "Ассы үстірті, Алматы облысы",
-      "photoCredit": "Фото: Ислам Мирсаитов · Wikimedia Commons · CC BY-SA 4.0",
+      "photo": "SCIMUN халықаралық БҰҰ моделі конференциясында делегаттардың дауыс беруі, 2018 жыл.",
+      "photoCredit": "Scimun / Wikimedia Commons · CC BY-SA 4.0",
       "course": "Сегіз сабақ",
       "applicationNote": "Төмендегі оқушы немесе оқытушы өтінімін толтырыңыз.",
       "status": "Алғашқы топ дайындалуда",
@@ -746,7 +780,8 @@ export const translations = {
       "team": "Командаға қосылыңыз",
       "notAccredited": "Сертификаттарды Steppe Scholars береді.",
       "about": "Steppe Scholars туралы",
-      "close": "Мәзірді жабу"
+      "close": "Мәзірді жабу",
+      "assignment": "Үй тапсырмасы"
     },
     "hero": {
       "eyebrow": "Қазақстанға арналған жастар бастамасы",
@@ -794,14 +829,16 @@ export const translations = {
         "summary": "Нақты дәлел құрастырып, сенімді сөйлеуді және таныстырылымның қалай бағаланатынын үйреніңіз.",
         "sessions": [
           [
-            "Танысу және сенімділік",
-            "Топпен және бағдарламамен танысып, оның құндылығын талқылаңыз. Қысқа, еркін сөйлеуден бастап, қобалжуды жеңу тәсілдерін үйреніңіз.",
-            "Қысқа таныстыру сөзі және сындарлы кері байланыс."
+            "Танысу, сенімділік және сөз дайындау",
+            "Топпен танысып, бағдарламаның мәнін және мектепте, жарыстар мен сұхбаттарда қарым-қатынастың маңызын талқылаймыз. Толқуды жеңу, тақырып таңдау және сөзді кіріспе, тезис, дәлел, қорытынды арқылы құру тәсілдерін үйренеміз.",
+            "Қысқа таныстыру, шағын сөз сөйлеу жаттығуы және қолдау көрсететін кері байланыс.",
+            "Таңдалған немесе берілген тақырып бойынша 30–45 секундтық сөз дайындау. Бір факт не мысал келтіру; бұл кезеңде қысқа жазбаларды қолдануға болады."
           ],
           [
-            "Сөз дайындау және сөйлеу",
-            "Екі түрлі сөйлеу бейнесін салыстырыңыз. Тақырып таңдау, зерттеу, кіріспе, тезис, дәлел, қорытынды, жаттау, импровизация, дауыс ырғағы мен дене тілін үйреніңіз.",
-            "Қысқа дәлелді сөз дайындап, ұсыныңыз және кері байланыс бойынша жетілдіріңіз."
+            "Сенімді сөз сөйлеу және жеткізу",
+            "Екі сөз сөйлеу бейнесін салыстырып, жақсы және әлсіз тұстарын анықтаймыз. Зерттеу, дәлелдеу құрылымы, қарсы уәж, жаттау, импровизация, дауыс екпіні, қарқын және дене тілін үйренеміз.",
+            "Әлсіз аргументті жақсартып, жазбаға тәуелді болмай табиғи сөйлеуге жаттығамыз.",
+            "Үлгі сөздің үш кемшілігін тауып, әсерін түсіндіру. Дәлел, қарсы уәж және әрекетке шақыруы бар 100–140 сөздік нұсқаны жазып, үш жеткізу тәсілін белгілеу."
           ]
         ]
       },
@@ -810,14 +847,16 @@ export const translations = {
         "summary": "Келісімге келуді, нақты сұрақ қоюды және БҰҰ моделі форматында идея қорғауды үйреніңіз.",
         "sessions": [
           [
-            "Келіссөз және дипломатия",
-            "Тараптардың ұстанымдары мен мүдделерін ажыратыңыз, ымыра табыңыз және топтық қарар жазыңыз. Авторлық пен мазмұнды сұрақтың көшбасшылықты қалай көрсететінін түсініңіз.",
-            "Қарар әзірлеп, таныстырушыларды таңдаңыз, сұрақтарға жауап беріңіз және дауыс беріңіз. Әркім сұрақ ұсынады; кейбір еріктілер оны дауыстап қояды."
+            "Келіссөз, дипломатия және мәселе шешу",
+            "Тараптардың мүдделерін анықтап, ымыра және ортақ шешім табуды үйренеміз. Қалалық кеңес үлгісінде топтар 100 шартты бірлікті оқу орны, спорт, кітап және қолжетімділік арасында бөледі; қолжетімділікке кемінде 20 бірлік қажет.",
+            "Әр топ қарар (әрекеттер мен бюджет көрсетілген ресми ұсыныс) жазады және оны таныстырып, қорғайтын сенімді екіге дейін өкілді, яғни демеушіні таңдайды. Әр оқушы басқа ұсыныстың әлсіз тұсы не іске асуы туралы сұрақ береді; еріктілер оны ауызша қоя алады. Сынып ең негізді шешімге дауыс береді.",
+            "Екі тапсырма: ұсынылған қарарды қолдайтын немесе оған қарсы 45–60 секундтық сөз жазып, дәлел мен жақсарту ұсыну; 4-сабақтағы цифрлық білім тақырыбына бір сенімді факт, бір топтың қажеттілігі және ықтимал шешім әкелу."
           ],
           [
-            "Қарарларды талдау және мәселе шешу",
-            "Қабылданған қарардың неге тиімді болғанын талдаңыз. Дәлел, ымыра және сындарлы пікір арқылы шешімді жақсарту жолын талқылаңыз.",
-            "Бұл үдерісті басқа нақты мәселеге қолданып, жеке үлесіңіз бен ымыраңызды бағалаңыз."
+            "Қолданбалы дипломатия және нақты шешімдер",
+            "Дауыс нәтижесін талдаймыз: неліктен ұсыныс қолдау алды, қандай сұрақтар кемшіліктерді ашты, келіссөз бен сөз сөйлеу қалай әсер етті және нені жақсартуға болады. Үйдегі сөздерге сындарлы кері байланыс береміз.",
+            "Оқушылар, мектептер және басқа тараптардың мүдделерін білдіріп, шалғай қауымдастықтарда цифрлық білімге қолжетімділікті талқылаймыз. Зерттеуге сүйеніп, үш әрекеттен тұратын ортақ шешім мен бір ымыраны түсіндіреміз.",
+            "Өз үлесіңіз, бір ымыра және бір жақсарту туралы қысқа жеке рефлексия жазу."
           ]
         ]
       },
@@ -826,14 +865,16 @@ export const translations = {
         "summary": "Негізделген қаржылық шешім қабылдап, бизнес-идеяны дамыту мен таныстыруды үйреніңіз.",
         "sessions": [
           [
-            "Қаржылық сауаттылық",
-            "Шартты мысал арқылы жинақ, бюджеттеу, тәуекел, балама құн және қаржылық шешімдерді зерттеңіз. Нақты инвестиция салынбайды.",
-            "Шартты бюджетті бөліңіз, шешімдеріңізді және балама нұсқаларды түсіндіріңіз."
+            "Жеке қаржы және бюджет",
+            "Қажеттілік пен қалау, бюджеттеу, төтенше жағдайға жинақ, балама құн және тәуекелді теңгемен берілген ойдан шығарылған мысалдар арқылы үйренеміз. Нақты ақша немесе жеке қаржылық мәлімет қажет емес.",
+            "Шартты бюджет құрып, күтпеген шығынға қарай оны өзгертіп, таңдаудың себебін түсіндіреміз.",
+            "100 000 ₸ тапсырмасы: 20 000 ₸ міндетті шығынға бөліп, қалғанын қажеттілік, қалау, жинақ және мақсатқа бөлу; күтпеген 15 000 ₸ шығыннан кейін қайта жоспарлау. Екі бюджет пен 100–150 сөздік түсіндірме тапсыру."
           ],
           [
-            "Кәсіпкерлік және таныстырылым",
-            "Бизнес-идеяны әзірлеңіз, мақсатты аудиторияны анықтаңыз, құндылығын түсіндіріңіз және бір-екі минуттық таныстырылым дайындаңыз.",
-            "Идеяны ұсыныңыз, басқа жобаларға шартты түрде инвестиция салу туралы дауыс беріп, әр таңдауды түсіндіріңіз."
+            "Кәсіпкерлік және бизнес шешімдері",
+            "Клиент қажеттілігін, құндылық ұсынысын, түсім, шығын, пайда, өзін-өзі ақтау шегі мен тәуекелді үйренеміз.",
+            "Топтар өнім, қызмет немесе коммерциялық емес идея әзірлеп, 1–2 минуттық таныстырылым жасайды. Әр оқушы басқа топтардың әр идеясына шартты инвестиция салу-салмау туралы дауыс беріп, әр шешімді негіздейді. Нақты ақша қолданылмайды.",
+            "Шынайы шартты бюджеті мен тәуекелді азайтудың бір тәсілі бар бизнес немесе жоба жоспарын тапсыру."
           ]
         ]
       },
@@ -842,14 +883,16 @@ export const translations = {
         "summary": "Жұппен қоғамдық мәселені зерттеп, дәлелге негізделген шешімді таныстырыңыз.",
         "sessions": [
           [
-            "Көшбасшылық және қоғамдық шешімдер",
-            "Мәселені, аудиторияны және дәлелдерді анықтаңыз. Нақты шешім мен үш әрекет әзірлеп, ресурстарды, тәуекелдерді және табыс өлшемдерін ескеріңіз.",
-            "Жұппен қорытынды жоба дайындап, жұмыс пен сөйлеу уақытын тең бөліңіз."
+            "Көшбасшылық және қауымдастық жобалары",
+            "Қоғамдық мәселені, аудиторияны, дәлелді анықтап, үш әрекет, ресурстар, тәуекелдер және табыс өлшемдері бар шешім әзірлеуді үйренеміз.",
+            "Жұп болып бір беттік ұсыныс жасап, екі минуттық таныстырылымды жаттықтырамыз. Серіктестер сөйлеу уақытын шамамен тең етіп өздері бөледі.",
+            "Бір беттік жоба жоспарын аяқтап, серіктеспен таныстырылымды жаттықтыру."
           ],
           [
             "Қорытынды таныстырылым",
-            "Жобаны таныстырып, дәлел мен шешімді түсіндіріңіз және сұрақтарға жауап беріңіз. Екі қатысушы да тең сөйлейді.",
-            "Бағалау критерийлері бойынша кері байланыс алыңыз және өз жетістігіңізді бағалаңыз."
+            "Коммуникация, зерттеу, топтық жұмыс, қаржылық ойлау және көшбасшылықты біріктіріп, қоғамдық мәселенің шешімін таныстырамыз әрі қорғаймыз.",
+            "Мәселені, аудиторияны, дәлелді, шешімді, үш әрекетті, ресурстарды, тәуекелді және табыс өлшемдерін түсіндіру. Екі серіктес шамамен тең сөйлеп, кері байланыс алып, сұрақтарға жауап береді.",
+            "Қысқа қорытынды рефлексияны аяқтау. Қосымша үй тапсырмасы жоқ."
           ]
         ]
       }
@@ -938,26 +981,34 @@ export const translations = {
       "founderRole": "Негізін қалаушы және директор",
       "storyTitle": "Негізін қалаушы туралы",
       "bio": [
-        "Мен Қазақстанда өсіп, жас кезімде АҚШ-қа көшіп бардым. БҰҰ моделі мен жас делегаттарға тәлімгерлік ету арқылы сенімділік, қарым-қатынас және дайындықтың оқушыларға қаншалықты көмектесетінін түсіндім. Қаржы мен халықаралық қатынастарға қызығушылығым мектептегі мүмкіндіктеріне қарамастан оқушыларға осы дағдыларды тәжірибеде қолдануға мүмкіндік беретін Steppe Scholars бағдарламасын құруға көмектесті."
+        "Менің атым Амир Қуанышев, мен көпшілік алдында сөйлеуге, халықаралық қатынастарға және қаржыға қызығатын қазақ-америкалық оқушымын. Жас кезімде Қазақстаннан АҚШ-қа көшіп, Қазақстанмен тығыз байланысымды сақтап келемін. БҰҰ моделі жарыстары мен жас делегаттарға тәлімгерлік ету сенімділік пен практикалық дағдылардың оқушыларға жаңа мүмкіндіктер ашатынын көрсетті. Қазақстандық оқушыларға осы мүмкіндіктерді қолжетімді ету үшін Steppe Scholars бағдарламасын құрдым."
       ],
       "credentialsTitle": "Тәжірибе және жетістіктер",
       "credentialsIntro": "Бағдарлама көпшілік алдында сөйлеу, дипломатия, тәлімгерлік және қаржы салаларындағы практикалық тәжірибеге негізделеді.",
       "credentials": [
         [
-          "Көпшілік алдында сөйлеу және БҰҰ моделі",
-          "Princeton PMUNC конференциясында Outstanding Delegate марапаты; UPenn ILMUNC жеке марапаты; William & Mary және Boston University конференцияларындағы марапаттар. Жаңа делегаттарға тәлімгерлік және комитет төрағасы тәжірибесі."
+          "Көпшілік алдында сөйлеу — БҰҰ моделі делегаты және тәлімгері",
+          "All-American Model UN рейтингі бойынша АҚШ-та бірінші орын алған Langley High School командасының құрамында үшінші жыл жарыстарға қатысып жүрмін. Ұлттық және халықаралық конференцияларда Princeton PMUNC Outstanding Delegate, UPenn ILMUNC XLII Honorable Mention, BosMUN және WMHSMUN жеке марапаттарын алдым. Кейін марапат алған жас делегаттарға тәлімгерлік етіп, төрелік пен кері байланысқа 80 сағат үлес қостым."
         ],
         [
-          "Дипломатия және мәдени байланыс",
-          "Жастар қызметіне және елшілік іс-шараларына қосқан үлесі үшін Вашингтондағы Қазақстан Елшісінен алғыс сертификатын алды."
+          "Дипломатия — Қазақстан Елшілігіндегі жастар көшбасшылығы",
+          "Елшіліктің мәдени шарасында Қазақстанды таныстырған жастар тобын басқардым, шараны ұйымдастыруға және Қазақстан–АҚШ қатынастарын нығайтуға үлес қостым. Елші Ержан Ашықбаевтың алғыс сертификатын алдым."
         ],
         [
-          "Қаржы және кәсіпкерлік",
-          "ForteBank-та тағылымдама, инвестициялар және капиталды басқарумен танысу. Young Investors Society аясында компанияларды зерттеу және инвестициялық таныстырылымдар дайындау."
+          "Қаржы — ForteBank тағылымдамасы және Young Investors Society",
+          "Қазақстандағы ForteBank-та жазғы қаржы тағылымдамасынан өтіп, капиталды басқару кеңесшілерінің жұмысын бақыладым, клиенттердің қаржылық кестелерін қарадым, портфельдерді талқылауға қатысып, нарықты зерттедім. Young Investors Society мүшелеріне инвестициялық талдау және акция таныстырылымдары бойынша көмектесемін."
         ],
         [
-          "Тіл және коммуникация",
-          "Вирджиния штатындағы ACTR орыс тілі олимпиадасында бірінші орын. Қазақстан мен АҚШ-тағы мәдениетаралық тәжірибе қолжетімді бағдарлама жасауға көмектеседі."
+          "Кәсіпкерлік — қаржыны басқару және бизнесті дамыту",
+          "Оқушылар жүргізетін фотобизнестің қаржысы мен әлеуметтік желілерін басқардым, жабдықтың қайтарымын бағалап, қызмет пакеттерін енгіздім. Бұл тәжірибе бизнес пен бюджеттеу сабақтарына негіз болады."
+        ],
+        [
+          "Көшбасшылық — сайланған атқарушы кеңес мүшесі және Fairfax County Youth Leadership Program",
+          "Langley атқарушы кеңесіне сайланып, мектеп іс-шараларын ұйымдастыруға және шығындарды бақылауға көмектесемін. 2027 жылғы Fairfax County Youth Leadership Program бағдарламасына, соның ішінде алдағы округтік мемлекеттік тағылымдамаға іріктелдім."
+        ],
+        [
+          "Тіл — ACTR орыс тілі олимпиадасының алтын жүлдегері",
+          "Вирджиния штатындағы ACTR орыс тілі олимпиадасында бірінші орын алдым. Орыс және ағылшын тілдеріндегі тәжірибем бағдарламадағы екі тілді оқыту тәсіліне ықпал етеді."
         ]
       ],
       "teamTitle": "Директорлар мен оқытушылар",
@@ -1025,7 +1076,7 @@ export const translations = {
         "who": [
           "Тәлімгерлікке қызығатын жоғары сынып оқушылары немесе студенттер",
           "Жақсы қарым-қатынас, жауапкершілік, негізінен орыс тілінде оқыта алу және базалық ағылшын",
-          "Бағдарлама басталғанға дейін екі екі сағаттық даярлық сабағына қатысуға және сабақтарды немесе шағын топтарды жүргізуге дайын болу"
+          "Бағдарлама басталғанға дейін негізін қалаушы өткізетін бір екі сағаттық даярлық сабағына қатысуға және сабақтарды немесе шағын топтарды жүргізуге дайын болу"
         ],
         "benefits": [
           [
