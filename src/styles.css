@@ -57,3 +57,26 @@
 /* Show the complete founder portrait instead of trimming it to a short landscape frame. */
 .about-founder-panel .founder-photo{align-self:start;background:#dfe7e5}
 .about-founder-panel .founder-photo img{display:block;width:100%;height:auto}
+
+/* Recruitment: both participation paths use the original blue, cream and gold palette. */
+.application-status{background:#f6f0e4;border-left:3px solid var(--gold);padding:17px 20px;margin:0 0 26px;color:var(--ink);font-size:15px}
+.application-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.application-card{display:flex;flex-direction:column;border:1px solid #dce4e1;background:#fffdf9;padding:clamp(24px,4vw,44px)}
+.application-card h2{font-size:clamp(29px,4vw,40px);line-height:1.13;margin:0 0 16px}
+.application-card>p{font-size:15px;color:var(--muted);margin:0 0 12px}
+.application-card h3{font-size:17px;margin:28px 0 14px}
+.application-card .check-list{gap:10px}
+.application-card .check-list li{font-size:14px;padding-bottom:10px}
+.application-instructor{background:#e9f2f3}
+.application-action{margin-top:auto;padding-top:30px;align-self:flex-start}
+.application-action .link-note{font-size:12px;color:var(--muted);margin-top:10px}
+.application-schedule{color:var(--muted);font-size:14px;margin:25px 0 0;max-width:850px}
+.project-card{background:#fffdf9;padding:34px;align-self:center;border-left:3px solid var(--gold)}
+.project-card p{font-size:17px;font-family:Georgia,serif;color:var(--ink);line-height:1.5}
+.about-team-panel .team-grid{grid-template-rows:none}
+.about-team-panel .team-card h3{margin:0 0 10px}
+.about-team-panel .team-card p{font-size:13px;color:var(--muted)}
+.about-qualifications .qualifications-grid p{margin:0}
+.about-qualifications .qualifications-grid article{min-height:82px;display:flex;align-items:center}
+.contact-card strong,.footer a{overflow-wrap:anywhere}
+@media(max-width:680px){.application-grid{grid-template-columns:1fr}.application-card{padding:28px 24px}.application-status{font-size:14px}}
