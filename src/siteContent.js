@@ -51,7 +51,7 @@ export const translations = {
       "notAccredited": "Certificates are issued by Steppe Scholars.",
       "about": "About Steppe Scholars",
       "close": "Close navigation",
-      "assignment": "Assignment",
+      "assignment": "After class",
       "feedbackSurvey": "Feedback survey"
     },
     "hero": {
@@ -101,15 +101,15 @@ export const translations = {
         "sessions": [
           [
             "Welcome, confidence & speech preparation",
-            "Meet the group, understand the program, and explore why communication matters in school, competitions and interviews. Learn strategies for overcoming nerves, finding a topic, and building a speech with a hook, claim, evidence and conclusion.",
-            "Give a brief introduction, practice a short argument, and receive feedback in a supportive setting.",
-            "Prepare a 30–45-second speech on a chosen or assigned topic. Include a fact or example; bullet notes are permitted at this stage."
+            "Get to know the group and discover how confidence and communication help in school, competitions and interviews. Learn how to build a clear speech with a hook, claim, evidence and conclusion.",
+            "Practice a short introduction and receive supportive feedback.",
+            "Prepare a short speech on a topic of your choice or an assigned topic."
           ],
           [
             "Persuasive speaking & delivery",
-            "Compare two speech videos to identify what works and what doesn't. Learn research, persuasive structure, counterarguments, memorization versus improvisation, vocal emphasis, cadence and body language.",
-            "Improve a weak argument and rehearse delivering it naturally, moving away from dependence on notes.",
-            "Speech makeover: identify three weaknesses in a sample speech and explain their effects. Rewrite it in 100–140 words with evidence, a counterargument and a call to action; mark three delivery cues."
+            "Compare effective and less effective speeches. Explore research, persuasion, memorization, improvisation, vocal emphasis and body language.",
+            "Improve a sample speech and experiment with different delivery techniques.",
+            "Rewrite a sample speech to make it more persuasive."
           ]
         ]
       },
@@ -119,15 +119,15 @@ export const translations = {
         "sessions": [
           [
             "Negotiation, diplomacy & problem-solving",
-            "Learn how to identify competing interests, negotiate tradeoffs and build shared solutions. In a simulated city council, teams must allocate 100 funding units across study space, sports, books and accessibility, with at least 20 for accessibility.",
-            "Each team writes a resolution (a formal proposal with actions and a budget) and chooses up to two sponsors who have earned teammates' trust to present and defend it. Every student submits a question about another proposal's weaknesses or feasibility; volunteers may ask theirs live. The class votes for the strongest solution.",
-            "Both tasks: record a 45–60-second speech for or against a proposed resolution, with evidence and an improvement; bring one reliable fact, an affected group's need and a possible solution for Session 4's digital education topic."
+            "Explore negotiation, compromise and decision-making through a simulated community funding problem.",
+            "Work in teams to draft a proposal, choose representatives to defend it, ask questions about other proposals and vote on the strongest solution.",
+            "Record a short position speech and research the next discussion topic."
           ],
           [
             "Applied diplomacy & real-world solutions",
-            "Review the resolution vote: why the winning proposal earned support, which questions revealed gaps, how negotiation and delivery influenced the outcome, and what could improve. Review speech assignments with constructive feedback.",
-            "Represent students, schools or other stakeholders in a forum on expanding digital education access in underserved communities. Use the research from homework to negotiate a shared three-action proposal and explain one tradeoff.",
-            "Write a short individual reflection on one contribution, one compromise and one improvement you would make."
+            "Review why certain proposals earned support and how questions, delivery and negotiation influenced the outcome.",
+            "Represent different interests in a discussion about access to digital education and negotiate a shared solution.",
+            "Reflect briefly on your contribution, a compromise and what you would improve."
           ]
         ]
       },
@@ -137,15 +137,15 @@ export const translations = {
         "sessions": [
           [
             "Personal finance & budgeting",
-            "Learn budgeting, needs versus wants, emergency savings, opportunity cost and basic risk. Work with fictional KZT amounts rather than real money or personal financial information.",
-            "Build a realistic hypothetical budget, adapt it to an unexpected expense, and explain the reasoning behind tradeoffs.",
-            "100,000 KZT challenge: reserve 20,000 KZT for essentials, allocate the rest toward needs, wants, savings and a goal, then revise after a 15,000 KZT unexpected expense. Submit both budgets and a 100–150-word explanation."
+            "Explore budgeting, savings, opportunity cost, needs versus wants and managing unexpected expenses.",
+            "Create and adjust a realistic budget using fictional amounts in tenge.",
+            "Complete a hypothetical budgeting challenge."
           ],
           [
             "Entrepreneurship & business decisions",
-            "Learn to identify a customer need, define a value proposition, calculate revenue, costs, profit and break-even, and evaluate risk.",
-            "Teams design a product, service or nonprofit idea and give a 1–2-minute pitch. Each student votes whether they would hypothetically invest in every other team's idea and must justify each decision. No real money is involved.",
-            "Submit the business or project plan with a realistic hypothetical budget and one way to reduce risk."
+            "Discover how businesses identify customer needs, earn revenue, manage costs and evaluate risk.",
+            "Develop and pitch a business idea. Decide which other teams you would hypothetically invest in and explain why.",
+            "Develop your business or project plan with a budget."
           ]
         ]
       },
@@ -155,14 +155,14 @@ export const translations = {
         "sessions": [
           [
             "Leadership & community problem-solving",
-            "Learn to define a real community problem, identify an audience, find evidence and design a solution with three actions, required resources, risks and measures of success.",
-            "Work in pairs to develop a one-page proposal and rehearse a two-minute pitch. Partners choose how to divide the presentation, with approximately equal speaking time.",
-            "Finalize the one-page project plan and practice the presentation with your partner."
+            "Learn to identify a community problem, research its causes and develop an evidence-based solution.",
+            "Work with a partner to plan your project, consider resources and risks, and rehearse your presentation.",
+            "Finish your project plan and practice with your partner."
           ],
           [
             "Final showcase",
-            "Bring together communication, research, teamwork, financial reasoning and leadership by explaining and defending your proposed community solution.",
-            "Present the problem, audience, evidence, solution, three actions, resources, risks and success measures. Both partners speak approximately equally, receive feedback and respond to questions.",
+            "Bring together the skills you have developed throughout the program.",
+            "Present your community solution with your partner, respond to questions and receive feedback.",
             "Share your experience and suggestions in a short program feedback survey. No additional homework."
           ]
         ]
@@ -302,8 +302,8 @@ export const translations = {
           "Organize feedback, track participation and learning outcomes, and document results accurately."
         ]
       ],
-      "missionTitle": "Our approach",
-      "mission": "Make learning accessible, practical and measurable. Students will be encouraged to ask questions, take initiative and apply what they learn. We will document participation, feedback and student work responsibly and share outcomes only with appropriate permission.",
+      "missionTitle": "Our mission",
+      "mission": "We created Steppe Scholars to make practical education in public speaking, diplomacy, business and leadership more accessible to young people across Kazakhstan. Through free, interactive workshops, we hope to help students build the confidence and skills to pursue new opportunities, participate in competitions and contribute to their communities.",
       "roleLabel": "Team responsibilities"
     },
     "join": {
@@ -417,7 +417,7 @@ export const translations = {
       "notAccredited": "Сертификаты выдаёт Steppe Scholars.",
       "about": "О Steppe Scholars",
       "close": "Закрыть меню",
-      "assignment": "Домашнее задание",
+      "assignment": "После занятия",
       "feedbackSurvey": "Опрос о программе"
     },
     "hero": {
@@ -467,15 +467,15 @@ export const translations = {
         "sessions": [
           [
             "Знакомство, уверенность и подготовка речи",
-            "Познакомимся, обсудим программу и значение коммуникации в школе, на соревнованиях и собеседованиях. Изучим способы справляться с волнением, выбирать тему и строить речь: вступление, тезис, доказательства и заключение.",
-            "Короткое знакомство, практическое выступление и конструктивная обратная связь в комфортной обстановке.",
-            "Подготовить речь на 30–45 секунд на выбранную или заданную тему с фактом или примером. На этом этапе можно использовать краткие заметки."
+            "Познакомимся с группой и узнаем, как уверенность и коммуникация помогают в школе, на соревнованиях и собеседованиях. Научимся строить речь: вступление, тезис, доказательства и заключение.",
+            "Коротко представимся и получим конструктивную обратную связь.",
+            "Подготовить короткую речь на выбранную или заданную тему."
           ],
           [
             "Убедительная речь и подача",
-            "Сравним два видео выступлений, чтобы выявить сильные и слабые стороны. Изучим исследование темы, структуру аргумента, контраргументы, запоминание, импровизацию, интонацию, темп и язык тела.",
-            "Улучшим слабый аргумент и потренируемся выступать естественно, постепенно отказываясь от опоры на заметки.",
-            "Разобрать три недостатка образца речи и объяснить их влияние. Переписать речь в 100–140 слов с доказательством, контраргументом и призывом к действию; отметить три приёма подачи."
+            "Сравним удачные и менее удачные выступления. Изучим поиск информации, убеждение, запоминание, импровизацию, интонацию и язык тела.",
+            "Улучшим образец речи и попробуем разные приёмы подачи.",
+            "Переработать образец речи, чтобы сделать его убедительнее."
           ]
         ]
       },
@@ -485,15 +485,15 @@ export const translations = {
         "sessions": [
           [
             "Переговоры, дипломатия и решение проблем",
-            "Научимся выявлять интересы сторон, искать компромиссы и общие решения. В имитации городского совета команды распределяют 100 условных единиц между учебными помещениями, спортом, книгами и доступностью, выделив на доступность не менее 20.",
-            "Каждая команда пишет резолюцию (официальное предложение с действиями и бюджетом) и выбирает до двух спонсоров — участников, которым доверяет представить и защитить идею. Все подают вопрос о слабых сторонах или реализуемости другого предложения; желающие задают вопросы вслух. Класс голосует за наиболее обоснованное решение.",
-            "Оба задания: записать речь на 45–60 секунд за или против предложенной резолюции с доказательством и улучшением; принести достоверный факт, потребность одной группы и возможное решение по теме цифрового образования к занятию 4."
+            "Изучим переговоры, компромиссы и принятие решений на примере распределения условного общественного бюджета.",
+            "В командах разработаем предложение, выберем представителей для его защиты, зададим вопросы другим командам и проголосуем за лучшее решение.",
+            "Записать короткую речь в поддержку или против предложения и изучить тему следующего обсуждения."
           ],
           [
             "Прикладная дипломатия и реальные решения",
-            "Разберём результаты голосования: почему победило предложение, какие вопросы выявили пробелы, как повлияли переговоры и подача, что можно улучшить. Обсудим домашние выступления и дадим обратную связь.",
-            "Представляя интересы учеников, школ и других участников, обсудим доступ к цифровому образованию в отдалённых сообществах. Используем домашнее исследование, согласуем план из трёх действий и объясним один компромисс.",
-            "Написать короткую личную рефлексию: один свой вклад, один компромисс и одно возможное улучшение."
+            "Разберём, почему одни предложения получили поддержку и как на результат повлияли вопросы, выступления и переговоры.",
+            "Представляя интересы разных групп, обсудим доступ к цифровому образованию и выработаем общее решение.",
+            "Кратко описать свой вклад, достигнутый компромисс и возможное улучшение."
           ]
         ]
       },
@@ -503,15 +503,15 @@ export const translations = {
         "sessions": [
           [
             "Личные финансы и бюджет",
-            "Изучим бюджетирование, потребности и желания, резервные сбережения, альтернативную стоимость и основные риски на вымышленных суммах в тенге, без реальных денег и личной финансовой информации.",
-            "Составим условный бюджет, скорректируем его после непредвиденных расходов и объясним выбор.",
-            "Задача на 100 000 ₸: выделить 20 000 ₸ на обязательные расходы, распределить остаток между потребностями, желаниями, сбережениями и целью; пересмотреть бюджет при расходе 15 000 ₸. Сдать оба бюджета и объяснение на 100–150 слов."
+            "Изучим бюджетирование, сбережения, альтернативную стоимость, потребности и желания, а также управление непредвиденными расходами.",
+            "Составим и скорректируем реалистичный бюджет на вымышленных суммах в тенге.",
+            "Выполнить практическое задание по условному бюджету."
           ],
           [
             "Предпринимательство и бизнес-решения",
-            "Изучим потребности клиентов, ценностное предложение, выручку, расходы, прибыль, точку безубыточности и риски.",
-            "Команды разработают продукт, услугу или некоммерческую идею и представят её за 1–2 минуты. Каждый ученик голосует, вложил бы он условные средства в каждую другую идею, и обосновывает каждый ответ. Реальных денег нет.",
-            "Сдать план бизнеса или проекта с реалистичным условным бюджетом и одним способом снизить риск."
+            "Узнаем, как компании определяют потребности клиентов, получают выручку, управляют расходами и оценивают риски.",
+            "Разработаем и представим бизнес-идею. Решим, в идеи каких команд мы условно инвестировали бы, и объясним почему.",
+            "Разработать план бизнеса или проекта с бюджетом."
           ]
         ]
       },
@@ -521,14 +521,14 @@ export const translations = {
         "sessions": [
           [
             "Лидерство и общественные проекты",
-            "Научимся определять общественную проблему, аудиторию, собирать доказательства и разрабатывать решение с тремя действиями, ресурсами, рисками и критериями успеха.",
-            "В парах подготовим одностраничное предложение и отрепетируем двухминутное выступление. Партнёры самостоятельно делят время примерно поровну.",
-            "Завершить одностраничный план проекта и отрепетировать выступление с партнёром."
+            "Научимся определять общественную проблему, изучать её причины и предлагать обоснованное решение.",
+            "В паре подготовим проект, учтём ресурсы и риски и отрепетируем презентацию.",
+            "Завершить план проекта и подготовить выступление с партнёром."
           ],
           [
             "Итоговая презентация",
-            "Объединим коммуникацию, исследование, командную работу, финансовое мышление и лидерство, представив и защитив решение общественной проблемы.",
-            "Представить проблему, аудиторию, доказательства, решение, три действия, ресурсы, риски и критерии успеха. Оба партнёра выступают примерно поровну, получают обратную связь и отвечают на вопросы.",
+            "Объединим навыки, полученные за время программы.",
+            "Представим решение общественной проблемы в паре, ответим на вопросы и получим обратную связь.",
             "Поделиться впечатлениями и предложениями в коротком опросе о программе. Дополнительного домашнего задания нет."
           ]
         ]
@@ -668,8 +668,8 @@ export const translations = {
           "Сбор обратной связи, учёт участия и результатов обучения, точное документирование."
         ]
       ],
-      "missionTitle": "Наш подход",
-      "mission": "Доступное, практическое и измеримое обучение. Мы поощряем вопросы, инициативу и применение навыков; ответственно документируем участие, обратную связь и работы учеников и публикуем результаты только с необходимого разрешения.",
+      "missionTitle": "Наша миссия",
+      "mission": "Мы создали Steppe Scholars, чтобы сделать практическое обучение публичным выступлениям, дипломатии, бизнесу и лидерству доступнее для молодёжи по всему Казахстану. Через бесплатные интерактивные занятия мы хотим помочь ученикам обрести уверенность и навыки, чтобы использовать новые возможности, участвовать в соревнованиях и вносить вклад в развитие своих сообществ.",
       "roleLabel": "Направления работы"
     },
     "join": {
@@ -783,7 +783,7 @@ export const translations = {
       "notAccredited": "Сертификаттарды Steppe Scholars береді.",
       "about": "Steppe Scholars туралы",
       "close": "Мәзірді жабу",
-      "assignment": "Үй тапсырмасы",
+      "assignment": "Сабақтан кейін",
       "feedbackSurvey": "Кері байланыс сауалнамасы"
     },
     "hero": {
@@ -833,15 +833,15 @@ export const translations = {
         "sessions": [
           [
             "Танысу, сенімділік және сөз дайындау",
-            "Топпен танысып, бағдарламаның мәнін және мектепте, жарыстар мен сұхбаттарда қарым-қатынастың маңызын талқылаймыз. Толқуды жеңу, тақырып таңдау және сөзді кіріспе, тезис, дәлел, қорытынды арқылы құру тәсілдерін үйренеміз.",
-            "Қысқа таныстыру, шағын сөз сөйлеу жаттығуы және қолдау көрсететін кері байланыс.",
-            "Таңдалған немесе берілген тақырып бойынша 30–45 секундтық сөз дайындау. Бір факт не мысал келтіру; бұл кезеңде қысқа жазбаларды қолдануға болады."
+            "Топпен танысып, сенімділік пен қарым-қатынастың мектепте, жарыстарда және сұхбаттарда қалай көмектесетінін білеміз. Сөздің құрылымын үйренеміз: кіріспе, тезис, дәлел және қорытынды.",
+            "Өзімізді қысқаша таныстырып, қолдау көрсететін кері байланыс аламыз.",
+            "Таңдалған немесе берілген тақырып бойынша қысқа сөз дайындау."
           ],
           [
             "Сенімді сөз сөйлеу және жеткізу",
-            "Екі сөз сөйлеу бейнесін салыстырып, жақсы және әлсіз тұстарын анықтаймыз. Зерттеу, дәлелдеу құрылымы, қарсы уәж, жаттау, импровизация, дауыс екпіні, қарқын және дене тілін үйренеміз.",
-            "Әлсіз аргументті жақсартып, жазбаға тәуелді болмай табиғи сөйлеуге жаттығамыз.",
-            "Үлгі сөздің үш кемшілігін тауып, әсерін түсіндіру. Дәлел, қарсы уәж және әрекетке шақыруы бар 100–140 сөздік нұсқаны жазып, үш жеткізу тәсілін белгілеу."
+            "Сәтті және әлсіздеу сөз сөйлеу үлгілерін салыстырамыз. Зерттеу, сендіру, жаттау, импровизация, дауыс екпіні және дене тілін үйренеміз.",
+            "Сөз үлгісін жақсартып, әртүрлі сөйлеу тәсілдерін қолданып көреміз.",
+            "Үлгі сөзді неғұрлым сенімді етіп қайта жазу."
           ]
         ]
       },
@@ -851,15 +851,15 @@ export const translations = {
         "sessions": [
           [
             "Келіссөз, дипломатия және мәселе шешу",
-            "Тараптардың мүдделерін анықтап, ымыра және ортақ шешім табуды үйренеміз. Қалалық кеңес үлгісінде топтар 100 шартты бірлікті оқу орны, спорт, кітап және қолжетімділік арасында бөледі; қолжетімділікке кемінде 20 бірлік қажет.",
-            "Әр топ қарар (әрекеттер мен бюджет көрсетілген ресми ұсыныс) жазады және оны таныстырып, қорғайтын сенімді екіге дейін өкілді, яғни демеушіні таңдайды. Әр оқушы басқа ұсыныстың әлсіз тұсы не іске асуы туралы сұрақ береді; еріктілер оны ауызша қоя алады. Сынып ең негізді шешімге дауыс береді.",
-            "Екі тапсырма: ұсынылған қарарды қолдайтын немесе оған қарсы 45–60 секундтық сөз жазып, дәлел мен жақсарту ұсыну; 4-сабақтағы цифрлық білім тақырыбына бір сенімді факт, бір топтың қажеттілігі және ықтимал шешім әкелу."
+            "Қоғамдық қаражатты бөлуге арналған үлгілік тапсырма арқылы келіссөз, ымыра және шешім қабылдауды үйренеміз.",
+            "Топпен ұсыныс әзірлеп, оны қорғайтын өкілдерді таңдаймыз, басқа топтарға сұрақ қойып, үздік шешімге дауыс береміз.",
+            "Ұсынысты қолдайтын не оған қарсы қысқа сөз жазып, келесі талқылау тақырыбын зерттеу."
           ],
           [
             "Қолданбалы дипломатия және нақты шешімдер",
-            "Дауыс нәтижесін талдаймыз: неліктен ұсыныс қолдау алды, қандай сұрақтар кемшіліктерді ашты, келіссөз бен сөз сөйлеу қалай әсер етті және нені жақсартуға болады. Үйдегі сөздерге сындарлы кері байланыс береміз.",
-            "Оқушылар, мектептер және басқа тараптардың мүдделерін білдіріп, шалғай қауымдастықтарда цифрлық білімге қолжетімділікті талқылаймыз. Зерттеуге сүйеніп, үш әрекеттен тұратын ортақ шешім мен бір ымыраны түсіндіреміз.",
-            "Өз үлесіңіз, бір ымыра және бір жақсарту туралы қысқа жеке рефлексия жазу."
+            "Ұсыныстарға неліктен қолдау көрсетілгенін, сұрақтар, сөз сөйлеу және келіссөз нәтижеге қалай әсер еткенін талдаймыз.",
+            "Әртүрлі топтың мүддесін білдіріп, цифрлық білімге қолжетімділікті талқылаймыз және ортақ шешімге келеміз.",
+            "Өз үлесіңіз, бір ымыра және мүмкін болатын жақсарту туралы қысқаша жазу."
           ]
         ]
       },
@@ -869,15 +869,15 @@ export const translations = {
         "sessions": [
           [
             "Жеке қаржы және бюджет",
-            "Қажеттілік пен қалау, бюджеттеу, төтенше жағдайға жинақ, балама құн және тәуекелді теңгемен берілген ойдан шығарылған мысалдар арқылы үйренеміз. Нақты ақша немесе жеке қаржылық мәлімет қажет емес.",
-            "Шартты бюджет құрып, күтпеген шығынға қарай оны өзгертіп, таңдаудың себебін түсіндіреміз.",
-            "100 000 ₸ тапсырмасы: 20 000 ₸ міндетті шығынға бөліп, қалғанын қажеттілік, қалау, жинақ және мақсатқа бөлу; күтпеген 15 000 ₸ шығыннан кейін қайта жоспарлау. Екі бюджет пен 100–150 сөздік түсіндірме тапсыру."
+            "Бюджеттеу, жинақ, балама құн, қажеттілік пен қалау және күтпеген шығындарды басқаруды үйренеміз.",
+            "Теңгемен берілген ойдан шығарылған сомаларды қолданып, бюджет құрып, оны түзетеміз.",
+            "Шартты бюджетке арналған практикалық тапсырманы орындау."
           ],
           [
             "Кәсіпкерлік және бизнес шешімдері",
-            "Клиент қажеттілігін, құндылық ұсынысын, түсім, шығын, пайда, өзін-өзі ақтау шегі мен тәуекелді үйренеміз.",
-            "Топтар өнім, қызмет немесе коммерциялық емес идея әзірлеп, 1–2 минуттық таныстырылым жасайды. Әр оқушы басқа топтардың әр идеясына шартты инвестиция салу-салмау туралы дауыс беріп, әр шешімді негіздейді. Нақты ақша қолданылмайды.",
-            "Шынайы шартты бюджеті мен тәуекелді азайтудың бір тәсілі бар бизнес немесе жоба жоспарын тапсыру."
+            "Кәсіпорындардың клиент қажеттілігін қалай анықтайтынын, түсім табатынын, шығын мен тәуекелді қалай бағалайтынын білеміз.",
+            "Бизнес-идея әзірлеп, таныстырамыз. Басқа топтардың қай идеясына шартты инвестиция салар едік және неліктен екенін түсіндіреміз.",
+            "Бюджеті бар бизнес немесе жоба жоспарын әзірлеу."
           ]
         ]
       },
@@ -887,14 +887,14 @@ export const translations = {
         "sessions": [
           [
             "Көшбасшылық және қауымдастық жобалары",
-            "Қоғамдық мәселені, аудиторияны, дәлелді анықтап, үш әрекет, ресурстар, тәуекелдер және табыс өлшемдері бар шешім әзірлеуді үйренеміз.",
-            "Жұп болып бір беттік ұсыныс жасап, екі минуттық таныстырылымды жаттықтырамыз. Серіктестер сөйлеу уақытын шамамен тең етіп өздері бөледі.",
-            "Бір беттік жоба жоспарын аяқтап, серіктеспен таныстырылымды жаттықтыру."
+            "Қоғамдық мәселені анықтауды, себептерін зерттеуді және дәлелге негізделген шешім ұсынуды үйренеміз.",
+            "Жұппен жоба әзірлеп, ресурстар мен тәуекелді қарастырамыз және таныстырылымға дайындаламыз.",
+            "Жоба жоспарын аяқтап, серіктеспен таныстырылымды жаттықтыру."
           ],
           [
             "Қорытынды таныстырылым",
-            "Коммуникация, зерттеу, топтық жұмыс, қаржылық ойлау және көшбасшылықты біріктіріп, қоғамдық мәселенің шешімін таныстырамыз әрі қорғаймыз.",
-            "Мәселені, аудиторияны, дәлелді, шешімді, үш әрекетті, ресурстарды, тәуекелді және табыс өлшемдерін түсіндіру. Екі серіктес шамамен тең сөйлеп, кері байланыс алып, сұрақтарға жауап береді.",
+            "Бағдарлама бойында алған дағдыларымызды біріктіреміз.",
+            "Серіктеспен қоғамдық мәселенің шешімін таныстырып, сұрақтарға жауап береміз және кері байланыс аламыз.",
             "Бағдарлама туралы әсерлеріңіз бен ұсыныстарыңызды қысқа сауалнамада бөлісіңіз. Қосымша үй тапсырмасы жоқ."
           ]
         ]
@@ -1034,8 +1034,8 @@ export const translations = {
           "Кері байланыс жинау, қатысу мен оқу нәтижелерін бақылау және нақты құжаттау."
         ]
       ],
-      "missionTitle": "Біздің тәсіліміз",
-      "mission": "Қолжетімді, практикалық және өлшенетін білім. Оқушыларға сұрақ қою, бастама көтеру және үйренген дағдыларды қолдану ұсынылады; қатысу, кері байланыс және жұмыстар жауапкершілікпен құжатталады, нәтижелер тиісті рұқсатпен ғана жарияланады.",
+      "missionTitle": "Біздің миссиямыз",
+      "mission": "Steppe Scholars бағдарламасын Қазақстанның түкпір-түкпіріндегі жастарға көпшілік алдында сөйлеу, дипломатия, бизнес және көшбасшылық бойынша практикалық білімді қолжетімді ету үшін құрдық. Тегін интерактивті сабақтар арқылы оқушылардың өзіне сенімділігін арттырып, жаңа мүмкіндіктерді пайдалануға, жарыстарға қатысуға және өз қауымдастығына үлес қосуға қажетті дағдыларды дамытуға көмектескіміз келеді.",
       "roleLabel": "Жұмыс бағыттары"
     },
     "join": {
